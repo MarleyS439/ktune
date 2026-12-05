@@ -1,315 +1,457 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="auto" data-lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KTune: storage and performance optimizer for KDE Plasma</title>
-  <meta name="description" content="KTune frees up space, tunes performance and fixes what slows KDE Plasma 6 down. Safe cleanup you can simulate first, verified duplicates, live processes and reversible tuning. Free to use.">
-  <meta name="theme-color" content="#3daee9">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="canonical" href="https://marleys439.github.io/ktune/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="KTune for KDE Plasma">
-  <meta property="og:description" content="Free up space, tune performance and fix what slows KDE Plasma down. Every change can be undone, every cleanup can be simulated.">
-  <meta property="og:url" content="https://marleys439.github.io/ktune/">
-  <meta property="og:image" content="https://marleys439.github.io/ktune/screenshots/overview.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KTune — Storage and performance for KDE Plasma 6</title>
+  <meta name="description" content="KTune frees up space, tunes performance and fixes what slows KDE Plasma 6 down. Cleanup you can simulate first, verified duplicates, live processes and reversible tuning. Free to use." />
+  <link rel="canonical" href="https://marleys439.github.io/ktune/" />
+  <meta name="theme-color" content="#1d99f3" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1e20" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KTune" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:url" content="https://marleys439.github.io/ktune/" />
+  <meta property="og:title" content="KTune — Storage and performance for KDE Plasma 6" />
+  <meta property="og:description" content="Free up space, tune performance and fix what slows KDE Plasma down. Every change can be undone, every cleanup can be simulated first." />
+  <meta property="og:image" content="https://marleys439.github.io/ktune/screenshots/overview.png" />
+  <meta property="og:image:width" content="1152" />
+  <meta property="og:image:height" content="720" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://marleys439.github.io/ktune/screenshots/overview.png" />
+
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
-<symbol id="i-cleanup" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 17.564453 2.7558594 L 14.298828 8.5742188 L 11.882812 7.1386719 L 10.861328 8.8574219 L 16.511719 12.216797 L 17.533203 10.496094 L 15.158203 9.0839844 L 18.435547 3.2441406 L 17.564453 2.7558594 z M 7 6 A 1 1 0 0 0 6 7 A 1 1 0 0 0 7 8 A 1 1 0 0 0 8 7 A 1 1 0 0 0 7 6 z M 3.5 7 A 0.5 0.5 0 0 0 3 7.5 A 0.5 0.5 0 0 0 3.5 8 A 0.5 0.5 0 0 0 4 7.5 A 0.5 0.5 0 0 0 3.5 7 z M 5 9 A 1 1 0 0 0 4 10 A 1 1 0 0 0 5 11 A 1 1 0 0 0 6 10 A 1 1 0 0 0 5 9 z M 10 10 C 8.8815125 11.564268 6.8355055 12.810894 3 13 L 3 14 C 5.1137135 17.371692 8 19 12 19 L 13 19 C 14.311249 17.412805 15.357513 15.967619 16 14 L 16 13 L 11 10 L 10 10 z M 10.529297 11.101562 L 14.857422 13.699219 C 14.284594 15.24586 13.385404 16.602833 12.273438 17.96875 C 8.9999995 18 6.052768 16.540538 4.3261719 13.830078 C 7.4443879 13.51946 9.3457156 12.545306 10.529297 11.101562 z " /> </symbol>
-<symbol id="i-junk" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 8 3 L 8 4 L 8 5 L 9 5 L 9 4 L 13 4 L 13 5 L 14 5 L 14 4 L 14 3 L 8 3 z M 4 6 L 4 7 L 18 7 L 18 6 L 4 6 z M 6 8 L 6 19 L 7 19 L 16 19 L 16 18 L 16 8 L 15 8 L 15 18 L 7 18 L 7 8 L 6 8 z " /> </symbol>
-<symbol id="i-duplicates" viewBox="0 0 22 22"><path style="fill:currentColor; fill-opacity:1; stroke:none" d="M 3 3 L 3 17 L 7 17 L 7 19 L 17 19 L 17 10 L 13 6 L 12 6 L 9 3 L 3 3 Z M 4 4 L 8 4 L 8 6 L 7 6 L 7 16 L 4 16 L 4 4 Z M 8 7 L 12 7 L 12 11 L 16 11 L 16 18 L 8 18 L 8 7 Z" /> </symbol>
-<symbol id="i-processes" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 3 3 L 3 7 L 3 18 L 3 19 L 13 19 L 19 19 L 19 18 L 19 13 L 19 7 L 19 3 L 3 3 z M 4 7 L 18 7 L 18 13 L 18 18 L 13 18 L 4 18 L 4 7 z M 9 10 L 9 16 L 14 13 L 9 10 z " /> </symbol>
-<symbol id="i-tuning" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 11 3 A 8 8 0 0 0 3 11 A 8 8 0 0 0 11 19 A 8 8 0 0 0 19 11 A 8 8 0 0 0 11 3 z M 11 4 A 7 7 0 0 1 18 11 A 7 7 0 0 1 11 18 A 7 7 0 0 1 4 11 A 7 7 0 0 1 11 4 z M 11 6 A 5 5 0 0 0 7.6816406 7.2675781 L 8.390625 7.9765625 A 4 4 0 0 1 11 7 A 4 4 0 0 1 15 11 L 16 11 A 5 5 0 0 0 11 6 z M 12.34375 8.1660156 L 10.197266 13.142578 C 10.074466 13.282368 9.9865731 13.452179 9.9394531 13.636719 C 9.9324531 13.666519 9.9249219 13.698216 9.9199219 13.728516 L 9.9140625 13.742188 L 9.9199219 13.742188 C 9.8299219 14.303648 10.140852 14.828938 10.638672 14.955078 C 11.137452 15.080448 11.659373 14.764692 11.845703 14.226562 L 11.853516 14.228516 L 11.853516 14.199219 C 11.861516 14.174519 11.870053 14.1501 11.876953 14.125 C 11.921853 13.94305 11.923313 13.752999 11.882812 13.574219 L 12.34375 8.1660156 z M 6.4746094 8.8886719 A 5 5 0 0 0 6 11 L 7 11 A 4 4 0 0 1 7.2382812 9.6523438 L 6.4746094 8.8886719 z " /> </symbol>
-<symbol id="i-startup" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="m11 3c-1.107998 0-2 .892002-2 2 0 .097284.011719.192036.025391.285156-2.909648.848995-5.02539 3.523737-5.02539 6.714844 0 3.878 3.122 7 7 7 3.878 0 7-3.122 7-7 0-1.586301-.52733-3.04152-1.410156-4.212891.243033-.182096.410156-.45871.410156-.787109 0-.554-.446-1-1-1-.328399 0-.605013.167123-.787109.410156-.664149-.500549-1.418203-.885712-2.238282-1.125.013672-.09312.025391-.187873.025391-.285156 0-1.107998-.892002-2-2-2m0 1c.554004 0 1 .445996 1 1 0 .027034-.01354.049691-.015625.076172-.322538-.045169-.648999-.076172-.984375-.076172-.335376 0-.661837.031003-.984375.076172-.002085-.026481-.015625-.049138-.015625-.076172 0-.554004.445996-1 1-1m0 2c.25958 0 .513703.01932.763672.052734.034758.004386.068949.010651.103516.015625.242093.036669.480551.085481.71289.148438 2.550944.691228 4.419922 3.00762 4.419922 5.783203 0 3.324-2.676 6-6 6-3.324 0-6-2.676-6-6 0-2.775584 1.868978-5.091975 4.419922-5.783203.23234-.062957.470797-.111768.71289-.148438.034567-.004974.068758-.011239.103516-.015625.249969-.033414.504092-.052734.763672-.052734m0 1v4c.554 0 1 .446 1 1h4c0-2.77-2.23-5-5-5" /> </symbol>
-<symbol id="i-diagnostics" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 4 3 L 4 19 L 13 19 L 13 18 L 5 18 L 5 4 L 17 4 L 17 13 L 18 13 L 18 3 L 4 3 z M 6 5 L 6 10 L 11 10 L 11 5 L 6 5 z M 12 5 L 12 6 L 16 6 L 16 5 L 12 5 z M 12 7 L 12 8 L 16 8 L 16 7 L 12 7 z M 12 9 L 12 10 L 16 10 L 16 9 L 12 9 z M 6 11 L 6 12 L 16 12 L 16 11 L 6 11 z M 6 13 L 6 14 L 13 14 L 13 13 L 6 13 z M 20.445312 13 L 15.853516 17.591797 L 14.707031 16.445312 L 14 17.152344 L 15.845703 19 L 15.851562 18.992188 L 15.859375 19 L 21.152344 13.707031 L 20.445312 13 z M 6 15 L 6 16 L 13 16 L 13 15 L 6 15 z " /> </symbol>
-<symbol id="i-weekly" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 6 3 C 6 3 5 2.99997 5 4 L 3 4 L 3 7 L 3 18 L 3 19 L 19 19 L 19 18 L 19 7 L 19 4 L 17 4 C 17 2.99997 16 3 16 3 L 13 3 C 13 3 12 2.99997 12 4 L 10 4 C 10 2.99997 9 3 9 3 L 6 3 z M 6 4 L 9 4 L 9 5 L 6 5 L 6 4 z M 13 4 L 16 4 L 16 5 L 13 5 L 13 4 z M 4 7 L 18 7 L 18 18 L 4 18 L 4 7 z M 6 8 L 6 10 L 8 10 L 8 8 L 6 8 z M 10 8 L 10 10 L 12 10 L 12 8 L 10 8 z M 14 8 L 14 10 L 16 10 L 16 8 L 14 8 z M 14 15 L 14 17 L 16 17 L 16 15 L 14 15 z " /> <path style="fill:#2ecc71;fill-opacity:1;stroke:none" d="M 6 11 L 6 13 L 8 13 L 8 11 L 6 11 z M 10 11 L 10 13 L 12 13 L 12 11 L 10 11 z M 14 11 L 14 13 L 16 13 L 16 11 L 14 11 z " /> </symbol>
-<symbol id="i-undo" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="m8.300781 3l-3.292969 3.292969-.207031.207031.207031.207031 3.292969 3.292969.707031-.707031-2.292969-2.292969h2.285156 1.00781.492188c3.047 0 5.5 2.453 5.5 5.5 0 3.047-2.453 5.5-5.5 5.5h-1.5v1h1.5c3.601 0 6.5-2.899 6.5-6.5 0-3.601-2.899-6.5-6.5-6.5h-.492188-1.00781-2.285156l2.292969-2.292969-.707031-.707031" /> </symbol>
-<symbol id="i-download" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 8 3 L 8 9 L 9 9 L 9 4 L 13 4 L 13 9 L 14 9 L 14 3 L 13 3 L 9 3 L 8 3 z M 5.7929688 10 L 5 10.816406 L 11 17 L 17 10.816406 L 16.207031 10 L 11 15.367188 L 5.7929688 10 z M 4 17 L 4 19 L 5 19 L 17 19 L 18 19 L 18 17 L 17 17 L 17 18 L 5 18 L 5 17 L 4 17 z " /> </symbol>
-<symbol id="i-search" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 9 3 C 5.6759952 3 3 5.6759952 3 9 C 3 12.324005 5.6759952 15 9 15 C 10.481205 15 11.830584 14.465318 12.875 13.582031 L 18.292969 19 L 19 18.292969 L 13.582031 12.875 C 14.465318 11.830584 15 10.481205 15 9 C 15 5.6759952 12.324005 3 9 3 z M 9 4 C 11.770005 4 14 6.2299952 14 9 C 14 11.770005 11.770005 14 9 14 C 6.2299952 14 4 11.770005 4 9 C 4 6.2299952 6.2299952 4 9 4 z " /> </symbol>
-<symbol id="i-overview" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 3 3 L 3 10 L 10 10 L 10 3 L 3 3 z M 12 3 L 12 10 L 19 10 L 19 3 L 12 3 z M 4 4 L 9 4 L 9 9 L 4 9 L 4 4 z M 3 12 L 3 19 L 10 19 L 10 12 L 3 12 z M 12 12 L 12 19 L 19 19 L 19 12 L 12 12 z M 13 13 L 18 13 L 18 18 L 13 18 L 13 13 z " /> </symbol>
-<symbol id="i-disk" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M5 3v16h12V3zm4 1h4a3 3 0 0 1 3 3v2.088a1.5 1.5 0 0 0-1 1.412 1.5 1.5 0 0 0 1 1.412V14l-2 2H8l-2-2v-2.088A1.5 1.5 0 0 0 7 10.5a1.5 1.5 0 0 0-1-1.412V7a3 3 0 0 1 3-3zM7 17h4v1H7zm6 0h2v1h-2z" /> </symbol>
-<symbol id="i-locked" viewBox="0 0 22 22"><rect style="fill:#f67400;fill-opacity:1;stroke:none" height="22" rx="2" width="22" /> <path style="fill:currentColor;fill-opacity:0.6;stroke:none" d="M2 0C.892 0 0 .892 0 2v18c0 1.108.892 2 2 2h18c1.108 0 2-.892 2-2V2c0-1.108-.892-2-2-2zm0 1h18c.554 0 1 .446 1 1v18c0 .554-.446 1-1 1H2c-.554 0-1-.446-1-1V2c0-.554.446-1 1-1z" /> <path d="M11 3C8.784 3 7 4.784 7 7v4H5v8h12v-8h-2V7c0-2.216-1.784-4-4-4m0 1c1.662 0 3 1.561 3 3.5V11H8V7.5C8 5.561 9.338 4 11 4" fill="#fff" /> </symbol>
-<symbol id="i-shield" viewBox="0 0 22 22"><g transform="translate(0,-1030.3622)"> <path style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none" d="M 11 3 C 11 3 9 5.6575188 3 6.3242188 C 3 6.3242188 3 15.6581 11 19 C 19 15.6581 19 6.3242188 19 6.3242188 C 13 5.6575188 11 3 11 3 z M 11 4.3769531 C 12.586995 5.7216531 14.87716 6.6187125 17.845703 7.0703125 C 17.684444 8.5155125 17.529828 9.6030967 17.15625 10.654297 C 16.37116 12.863397 15.455775 14.207328 14.634766 15.173828 C 13.362538 16.671528 12.207192 17.277659 11 17.880859 C 9.792808 17.277659 8.6374614 16.671528 7.3652344 15.173828 C 6.5442254 14.207328 5.62884 12.863397 4.84375 10.654297 C 4.470172 9.6030967 4.3155559 8.5155125 4.1542969 7.0703125 C 7.1228399 6.6187125 9.413005 5.7216531 11 4.3769531 z M 11 5.5761719 C 9.256509 6.7864719 7.2978492 7.3994064 5.3320312 7.8164062 C 6.2628772 13.098406 8.268115 15.357084 11 16.771484 C 13.731885 15.357084 15.737124 13.098406 16.667969 7.8164062 C 14.702151 7.3994063 12.743491 6.7864719 11 5.5761719 z " transform="translate(0,1030.3622)" /> <path style="fill:#27ae60;fill-opacity:1;stroke:none" d="m 15,1041.3622 c 2.216,0 4,1.784 4,4 0,2.216 -1.784,4 -4,4 -2.216,0 -4,-1.784 -4,-4 0,-2.216 1.784,-4 4,-4 z" /> <path style="fill:#ffffff" d="M 17 13 L 14 16 L 13 15 L 12 16 L 13 17 L 14 18 L 18 14 L 17 13 z " transform="translate(0,1030.3622)" /> </g> </symbol>
-<symbol id="i-warning" viewBox="0 0 22 22"><path d="m11.006318 3.0000261a0.72728737 0.72727154 0 0 0-0.65674 0.4021811l-7.2728738 14.545431a0.72728737 0.72727154 0 0 0 0.6509222 1.052362h14.545748a0.72728737 0.72727154 0 0 0 0.650922-1.052362l-7.272874-14.545431a0.72728737 0.72727154 0 0 0-0.645104-0.4021811z" fill="#f67400" style=";fill:#f67400" /> <path d="m10 8v5h2v-5zm0 7v2h2v-2z" fill="#fff" /> </symbol>
-<symbol id="i-info" viewBox="0 0 22 22"><rect x="3" y="3" width="16" height="16" rx="2" fill="currentColor" /> <path d="m10 6v2h2v-2zm0 4v6h2v-6z" fill="#fff" /> </symbol>
-<symbol id="i-positive" viewBox="0 0 22 22"><rect x="3" y="3" width="16" height="16" rx="1.4545455" fill="#27ae60" style=";fill:#27ae60" /> <path d="M 18.99323,4.3805651 9,14 5.7332785,10.623339 4.3852425,12.059327 9,16.828 l 10,-10 z" fill="#fff" /> </symbol>
-<symbol id="i-terminal" viewBox="0 0 22 22"><g fill="currentColor" fill-rule="evenodd" style=";fill:currentColor"> <path d="m3 3v16h16v-16zm1 1h14v14h-14z" /> <path d="m6.5 5.7929688-.7070312.7070312 3.5 3.5c-1.1666667 1.166667-2.3333336 2.333333-3.5 3.5l.7070312.707031c1.4023444-1.402343 2.8046874-2.804687 4.207031-4.207031-1.4023437-1.4023437-2.8046873-2.8046875-4.207031-4.2070312z" /> <path d="m10 15h6v1h-6z" /> </g> </symbol>
-<symbol id="i-build" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 11 3 C 10.32479 3.004 9.65279 3.092995 9 3.265625 L 9 4.2988281 L 9 4.3105469 A 7 7 0 0 0 7.6835938 4.8554688 L 7.6757812 4.8476562 L 6.9433594 4.1152344 C 5.7764094 4.8032844 4.8032844 5.7764094 4.1152344 6.9433594 L 4.6367188 7.4648438 L 4.8554688 7.6835938 A 7 7 0 0 0 4.3085938 9 L 4.2949219 9 L 3.2597656 9 C 3.0891456 9.65304 3.00187 10.32505 3 11 C 3.004 11.67521 3.093005 12.34721 3.265625 13 L 4.2988281 13 L 4.3105469 13 A 7 7 0 0 0 4.8554688 14.316406 L 4.6367188 14.535156 L 4.1152344 15.056641 C 4.8032844 16.223601 5.7763994 17.196716 6.9433594 17.884766 L 7.4648438 17.363281 L 7.6835938 17.144531 A 7 7 0 0 0 9 17.691406 L 9 18 L 9 18.740234 C 9.65304 18.910854 10.32504 18.99813 11 19 C 11.67496 18.99813 12.34696 18.910854 13 18.740234 L 13 18 L 13 17.691406 A 7 7 0 0 0 14.316406 17.144531 L 14.535156 17.363281 L 15.056641 17.884766 C 16.223601 17.196716 17.196716 16.223601 17.884766 15.056641 L 17.363281 14.535156 L 17.144531 14.316406 A 7 7 0 0 0 17.689453 13 L 17.701172 13 L 18.734375 13 C 18.907005 12.34721 18.996 11.67521 19 11 C 18.99813 10.32505 18.910854 9.65304 18.740234 9 L 17.705078 9 L 17.691406 9 A 7 7 0 0 0 17.144531 7.6835938 L 17.363281 7.4648438 L 17.884766 6.9433594 C 17.196716 5.7764094 16.223591 4.8032844 15.056641 4.1152344 L 14.324219 4.8476562 L 14.316406 4.8554688 A 7 7 0 0 0 13 4.3105469 L 13 4.2988281 L 13 3.265625 C 12.34721 3.092995 11.67521 3.004 11 3 z M 11 4 C 11.33491 4.0012 11.66956 4.0273719 12 4.0761719 L 12 4.0800781 L 12 5 L 12 5.0859375 A 6 6 0 0 1 14.470703 6.1152344 L 14.535156 6.0507812 L 15.185547 5.4003906 L 15.1875 5.3984375 C 15.72484 5.7991075 16.201446 6.2742469 16.603516 6.8105469 L 16.599609 6.8144531 L 15.949219 7.4648438 L 15.886719 7.5273438 A 6 6 0 0 1 16.910156 10 L 17 10 L 17.921875 10 L 17.925781 10 C 17.974081 10.33106 17.9995 10.66455 18 11 C 17.9988 11.33491 17.972628 11.66955 17.923828 12 L 17.919922 12 L 17 12 L 16.914062 12 A 6 6 0 0 1 15.884766 14.470703 L 15.949219 14.535156 L 16.599609 15.185547 L 16.601562 15.1875 C 16.200893 15.72484 15.725753 16.201456 15.189453 16.603516 L 15.185547 16.599609 L 14.535156 15.949219 L 14.472656 15.886719 A 6 6 0 0 1 12 16.910156 L 12 17 L 12 17.921875 L 12 17.925781 C 11.66894 17.974081 11.33545 17.9995 11 18 C 10.66455 17.9995 10.33106 17.974081 10 17.925781 L 10 17.921875 L 10 17 L 10 16.910156 A 6 6 0 0 1 7.5273438 15.886719 L 7.4648438 15.949219 L 6.8144531 16.599609 L 6.8105469 16.603516 C 6.2742469 16.201456 5.7991075 15.72484 5.3984375 15.1875 L 5.4003906 15.185547 L 6.0507812 14.535156 L 6.1152344 14.470703 A 6 6 0 0 1 5.0859375 12 L 5 12 L 4.0800781 12 L 4.0761719 12 C 4.0273719 11.66955 4.0012 11.33491 4 11 C 4.0005 10.66455 4.0259187 10.33106 4.0742188 10 L 4.078125 10 L 5 10 L 5.0898438 10 A 6 6 0 0 1 6.1132812 7.5273438 L 6.0507812 7.4648438 L 5.4003906 6.8144531 L 5.3964844 6.8105469 C 5.7985544 6.2742469 6.27516 5.7991075 6.8125 5.3984375 L 6.8144531 5.4003906 L 7.4648438 6.0507812 L 7.5292969 6.1152344 A 6 6 0 0 1 10 5.0859375 L 10 5 L 10 4.0800781 L 10 4.0761719 C 10.33044 4.0273719 10.66509 4.0012 11 4 z M 9 8 L 9 14 L 14 11 L 9 8 z " /> </symbol>
-<symbol id="i-simulate" viewBox="0 0 22 22"><path d="m3 3v16l16-8z" fill="currentColor" style=";fill:currentColor" /> </symbol>
-<symbol id="i-external" viewBox="0 0 22 22"><path style="fill:currentColor;fill-opacity:1;stroke:none" d="M 3 7 C 2.4459904 7 2 7.4459904 2 8 L 2 14 C 2 14.55401 2.4459904 15 3 15 L 9 15 C 9.55401 15 10 14.55401 10 14 L 10 13 L 12 13 L 12 14 C 12 14.554 12.44599 15 13 15 L 19 15 C 19.55401 15 20 14.554 20 14 L 20 8 C 20 7.446 19.55401 7 19 7 L 13 7 C 12.44599 7 12 7.446 12 8 L 12 9 L 10 9 L 10 8 C 10 7.4459904 9.55401 7 9 7 L 3 7 z M 3 8 L 7 8 L 9 8 L 9 9 C 8.4459904 9 8 9.4459904 8 10 L 8 12 C 8 12.55401 8.4459904 13 9 13 L 9 14 L 7 14 L 3 14 L 3 8 z M 13 8 L 16 8 L 19 8 L 19 14 L 16 14 L 13 14 L 13 13 C 13.55401 13 14 12.55401 14 12 L 14 10 C 14 9.4459904 13.55401 9 13 9 L 13 8 z M 9 10 L 13 10 L 13 12 L 9 12 L 9 10 z " /> </symbol>
-</svg>
+  <!-- Plasma Top Panel -->
+  <header class="plasma-panel" role="banner">
+    <div class="container panel-inner">
+      <a href="#top" class="brand" aria-label="KTune home">
+        <img src="icon.svg" alt="KTune" width="28" height="28" class="brand-icon" />
+        <span class="brand-name">KTune</span>
+        <span class="badge-plasma" data-i18n="panelBadge">KDE Plasma 6</span>
+      </a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="#top"><img src="icon.svg" alt="">KTune</a>
-      <nav class="nav" aria-label="Main">
-        <a class="flat optional" href="#features">Features</a>
-        <a class="flat optional" href="#tour">Tour</a>
-        <a class="flat optional" href="#safety">Safety</a>
-        <a class="flat" href="https://marleys439.github.io/">More apps</a>
-        <a class="btn suggested" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+      <nav class="panel-nav" aria-label="Primary navigation">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#safety" data-i18n="navSafety">Safety</a>
+        <a href="#compatibility" data-i18n="navCompat">Compatibility</a>
+        <a href="#install" data-i18n="navInstall">Install</a>
+        <a href="https://marleys439.github.io/" data-i18n="navApps">More apps</a>
       </nav>
+
+      <div class="panel-actions">
+        <button id="langToggle" type="button" class="breeze-toolbtn" title="Switch language / Trocar idioma" aria-label="Switch language">
+          <span class="toolbtn-label" id="langLabel">PT</span>
+        </button>
+        <button id="themeToggle" type="button" class="breeze-toolbtn" title="Toggle Breeze Light/Dark" aria-label="Toggle Breeze Light/Dark">
+          <svg id="themeIconSun" class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <svg id="themeIconMoon" class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+          <span class="toolbtn-label" id="themeLabel">Dark</span>
+        </button>
+        <a href="https://github.com/MarleyS439/ktune" target="_blank" rel="noopener noreferrer" class="breeze-btn breeze-btn-ghost">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
     </div>
   </header>
 
   <main id="top">
+    <!-- Hero Section -->
     <section class="hero">
-      <div class="wrap">
-        <div class="hero-text">
-          <img class="app-icon" src="icon.svg" width="96" height="96" alt="KTune icon">
-          <h1>KTune</h1>
-          <p class="tagline">Free up space, tune performance and fix what slows KDE Plasma down. Every change can be undone, and every cleanup can be simulated first.</p>
-          <div class="actions">
-            <a class="btn suggested large" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
-            <a class="btn large" href="https://github.com/MarleyS439/ktune"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>Source code</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <img src="icon.svg" alt="" width="16" height="16" />
+            <span data-i18n="heroKicker">App for KDE Plasma 6 · v1.2.0</span>
           </div>
-          <div class="facts">
-            <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg>Free to use</span>
-            <span class="chip">Plasma 6 · Qt 6 · Kirigami</span>
-            <span class="chip">English · Português</span>
-          </div>
-        </div>
-        <div class="desktop">
-          <div class="window">
-            <div class="titlebar"><img class="app" src="icon.svg" alt=""><span class="title">Overview — KTune</span><span class="buttons" aria-hidden="true"><span><svg viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M2 6.5l3-3 3 3"/></svg></span><span class="close"><svg viewBox="0 0 10 10"><path d="M2.6 2.6l4.8 4.8M7.4 2.6L2.6 7.4"/></svg></span></span></div>
-            <a href="screenshots/overview.png" title="Open the full-size screenshot"><picture><source srcset="screenshots/overview-dark.png" media="(prefers-color-scheme: dark)"><img src="screenshots/overview.png" width="1152" height="720" fetchpriority="high" alt="KTune overview with a health score, disk, memory, CPU and startup cards, and a list of things to fix"></picture></a>
-          </div>
-          <div class="panel" aria-hidden="true">
-            <span class="launcher"></span>
-            <span class="task"><img src="img/system-file-manager.svg" alt=""></span>
-            <span class="task"><img src="img/utilities-terminal.svg" alt=""></span>
-            <span class="task"><img src="img/systemsettings.svg" alt=""></span>
-            <span class="task active"><img src="icon.svg" alt=""></span>
-            <span class="sep"></span>
-            <span class="clock">11:36<small>Fri, Dec 5</small></span>
-          </div>
-        </div>
-      </div>
-    </section>
+          <h1 data-i18n="heroTitle">Free up space and keep KDE Plasma fast, without deleting what matters</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            A native storage and performance tool built with C++20, Qt 6 and Kirigami. It finds what is wrong, explains it in plain language and fixes it with one click. Every change can be undone, and every cleanup can be simulated first.
+          </p>
 
-    <section id="features" class="view">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>One place to keep Plasma fast and tidy</h2>
-          <p>A native Kirigami app that finds what is wrong, explains it in plain language and fixes it with one click.</p>
-        </div>
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cleanup"/></svg><h3>Cleanup you can simulate</h3></div>
-            <p>Caches, logs, package caches and old builds, sorted by safety. <strong>Simulate</strong> shows exactly what would happen, without asking for a password.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-junk"/></svg><h3>Junk and leftovers</h3></div>
-            <p>Unfinished downloads, <code>.DS_Store</code>, crash dumps and folders left by removed apps go to the Trash, so they can be restored.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-duplicates"/></svg><h3>Duplicates, verified</h3></div>
-            <p>Byte-by-byte comparison, a smart suggestion of which copy stays, and a second check right before anything is moved.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-processes"/></svg><h3>Live processes</h3></div>
-            <p>CPU, memory and disk per second. The list holds still while you look, so a row never moves away from your click.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-tuning"/></svg><h3>Reversible tuning</h3></div>
-            <p>Power profile, sched_ext scheduler, swappiness, earlyoom, VA-API and Wi-Fi power saving, each in one place.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-startup"/></svg><h3>Faster startup</h3></div>
-            <p>See what slows the boot, stop waiting for the network and switch login apps and services on or off.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-diagnostics"/></svg><h3>Diagnostics</h3></div>
-            <p>Temperatures, drives, battery wear, failed services, boot errors, broken shortcuts and package integrity.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-weekly"/></svg><h3>Weekly autopilot</h3></div>
-            <p>An optional automatic cleanup that only touches safe items, and never what you deleted recently.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+          <div class="hero-cta">
+            <a href="#install" class="breeze-btn breeze-btn-primary">
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span data-i18n="ctaDownload">Download and Install</span>
+            </a>
+            <a href="https://github.com/MarleyS439/ktune/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer" class="breeze-btn breeze-btn-secondary">
+              <span data-i18n="ctaRelease">Release v1.2.0</span>
+            </a>
+          </div>
 
-    <section id="tour">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Take the tour</h2>
-          <p>Native to Plasma: Breeze, your accent color and your light or dark theme. The screenshots follow yours.</p>
-        </div>
-        <div class="tabbar" role="tablist" aria-label="KTune pages">
-          <button class="tab" role="tab" id="tab-cleanup" aria-controls="panel-cleanup" aria-selected="true" tabindex="0"><svg class="icon" aria-hidden="true"><use href="#i-cleanup"/></svg>Cleanup</button>
-          <button class="tab" role="tab" id="tab-disk-usage" aria-controls="panel-disk-usage" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-disk"/></svg>Disk usage</button>
-          <button class="tab" role="tab" id="tab-processes" aria-controls="panel-processes" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-processes"/></svg>Processes</button>
-          <button class="tab" role="tab" id="tab-tuning" aria-controls="panel-tuning" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-tuning"/></svg>Tuning</button>
-          <button class="tab" role="tab" id="tab-startup" aria-controls="panel-startup" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-startup"/></svg>Startup</button>
-          <button class="tab" role="tab" id="tab-diagnostics" aria-controls="panel-diagnostics" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-diagnostics"/></svg>Diagnostics</button>
-        </div>
-        <div class="stage">
-        <div class="tabpanel" role="tabpanel" id="panel-cleanup" aria-labelledby="tab-cleanup">
-          <div class="window">
-            <div class="titlebar"><img class="app" src="icon.svg" alt=""><span class="title">Cleanup — KTune</span><span class="buttons" aria-hidden="true"><span><svg viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M2 6.5l3-3 3 3"/></svg></span><span class="close"><svg viewBox="0 0 10 10"><path d="M2.6 2.6l4.8 4.8M7.4 2.6L2.6 7.4"/></svg></span></span></div>
-            <a href="screenshots/cleanup.png" title="Open the full-size screenshot"><picture><source srcset="screenshots/cleanup-dark.png" media="(prefers-color-scheme: dark)"><img src="screenshots/cleanup.png" width="1152" height="720" loading="lazy" alt="Cleanup page with browser cache, Gradle cache and other targets, each with a safety badge"></picture></a>
-          </div>
-          <div class="caption">
-            <div><h3>Cleanup</h3><p>Caches and other targets, sorted by how safe they are to remove.</p></div>
-            <ul><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span><strong>Simulate</strong> lists exactly what would happen, without a password</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Junk and leftovers of removed apps go to the Trash</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>An optional Snapper snapshot before system cleanup</span></li></ul>
-          </div>
-        </div>
-        <div class="tabpanel" role="tabpanel" id="panel-disk-usage" aria-labelledby="tab-disk-usage" hidden>
-          <div class="window">
-            <div class="titlebar"><img class="app" src="icon.svg" alt=""><span class="title">Disk usage — KTune</span><span class="buttons" aria-hidden="true"><span><svg viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M2 6.5l3-3 3 3"/></svg></span><span class="close"><svg viewBox="0 0 10 10"><path d="M2.6 2.6l4.8 4.8M7.4 2.6L2.6 7.4"/></svg></span></span></div>
-            <a href="screenshots/disk-usage.png" title="Open the full-size screenshot"><picture><source srcset="screenshots/disk-usage-dark.png" media="(prefers-color-scheme: dark)"><img src="screenshots/disk-usage.png" width="1152" height="720" loading="lazy" alt="Disk usage page with partitions and the largest items, some marked as protected"></picture></a>
-          </div>
-          <div class="caption">
-            <div><h3>Disk usage</h3><p>Find out what takes up the space.</p></div>
-            <ul><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>The largest folders and files, old builds and old downloads</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Duplicates with a suggested copy to keep</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Protected items have no remove button</span></li></ul>
-          </div>
-        </div>
-        <div class="tabpanel" role="tabpanel" id="panel-processes" aria-labelledby="tab-processes" hidden>
-          <div class="window">
-            <div class="titlebar"><img class="app" src="icon.svg" alt=""><span class="title">Processes — KTune</span><span class="buttons" aria-hidden="true"><span><svg viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M2 6.5l3-3 3 3"/></svg></span><span class="close"><svg viewBox="0 0 10 10"><path d="M2.6 2.6l4.8 4.8M7.4 2.6L2.6 7.4"/></svg></span></span></div>
-            <a href="screenshots/processes.png" title="Open the full-size screenshot"><picture><source srcset="screenshots/processes-dark.png" media="(prefers-color-scheme: dark)"><img src="screenshots/processes.png" width="1152" height="720" loading="lazy" alt="Live process list sorted by memory, with CPU and disk use per second"></picture></a>
-          </div>
-          <div class="caption">
-            <div><h3>Processes</h3><p>A live view of what your computer is doing.</p></div>
-            <ul><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>CPU, memory and disk per second, read straight from <code>/proc</code></span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Pauses by itself while the pointer is over the list</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>System processes are protected and cannot be ended</span></li></ul>
-          </div>
-        </div>
-        <div class="tabpanel" role="tabpanel" id="panel-tuning" aria-labelledby="tab-tuning" hidden>
-          <div class="window">
-            <div class="titlebar"><img class="app" src="icon.svg" alt=""><span class="title">Tuning — KTune</span><span class="buttons" aria-hidden="true"><span><svg viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M2 6.5l3-3 3 3"/></svg></span><span class="close"><svg viewBox="0 0 10 10"><path d="M2.6 2.6l4.8 4.8M7.4 2.6L2.6 7.4"/></svg></span></span></div>
-            <a href="screenshots/tuning.png" title="Open the full-size screenshot"><picture><source srcset="screenshots/tuning-dark.png" media="(prefers-color-scheme: dark)"><img src="screenshots/tuning.png" width="1152" height="720" loading="lazy" alt="Performance tuning page with profiles and settings"></picture></a>
-          </div>
-          <div class="caption">
-            <div><h3>Tuning</h3><p>Reversible settings that make a difference.</p></div>
-            <ul><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Power profile, sched_ext scheduler, swappiness and earlyoom</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Hardware video decoding (VA-API) in browsers</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Every change is logged and can be undone</span></li></ul>
-          </div>
-        </div>
-        <div class="tabpanel" role="tabpanel" id="panel-startup" aria-labelledby="tab-startup" hidden>
-          <div class="window">
-            <div class="titlebar"><img class="app" src="icon.svg" alt=""><span class="title">Startup — KTune</span><span class="buttons" aria-hidden="true"><span><svg viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M2 6.5l3-3 3 3"/></svg></span><span class="close"><svg viewBox="0 0 10 10"><path d="M2.6 2.6l4.8 4.8M7.4 2.6L2.6 7.4"/></svg></span></span></div>
-            <a href="screenshots/startup.png" title="Open the full-size screenshot"><picture><source srcset="screenshots/startup-dark.png" media="(prefers-color-scheme: dark)"><img src="screenshots/startup.png" width="1152" height="720" loading="lazy" alt="Startup page with boot time, slowest services and apps that start automatically"></picture></a>
-          </div>
-          <div class="caption">
-            <div><h3>Startup</h3><p>A faster boot and a lighter session.</p></div>
-            <ul><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Boot time and the services that took the longest</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Stop waiting for the network during boot</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Turn login apps and services on or off</span></li></ul>
-          </div>
-        </div>
-        <div class="tabpanel" role="tabpanel" id="panel-diagnostics" aria-labelledby="tab-diagnostics" hidden>
-          <div class="window">
-            <div class="titlebar"><img class="app" src="icon.svg" alt=""><span class="title">Diagnostics — KTune</span><span class="buttons" aria-hidden="true"><span><svg viewBox="0 0 10 10"><path d="M2 3.5l3 3 3-3"/></svg></span><span><svg viewBox="0 0 10 10"><path d="M2 6.5l3-3 3 3"/></svg></span><span class="close"><svg viewBox="0 0 10 10"><path d="M2.6 2.6l4.8 4.8M7.4 2.6L2.6 7.4"/></svg></span></span></div>
-            <a href="screenshots/diagnostics.png" title="Open the full-size screenshot"><picture><source srcset="screenshots/diagnostics-dark.png" media="(prefers-color-scheme: dark)"><img src="screenshots/diagnostics.png" width="1152" height="720" loading="lazy" alt="Diagnostics page with errors since boot and broken shortcuts"></picture></a>
-          </div>
-          <div class="caption">
-            <div><h3>Diagnostics</h3><p>Find problems before they find you.</p></div>
-            <ul><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Temperatures, drives and battery wear</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Failed services, boot errors and broken shortcuts</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><span>Package integrity with <code>pacman -Qk</code></span></li></ul>
-          </div>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="view">
-      <div class="wrap split">
-        <div>
-          <h2>Built not to delete what matters</h2>
-          <p class="lead">Every item KTune offers to remove is rated first, and rated again right before it is touched.</p>
-          <ul class="checklist">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-simulate"/></svg><div><strong>Simulate first</strong><span>See the exact list of what would be deleted, moved to the Trash or run as administrator.</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-junk"/></svg><div><strong>The Trash, not the void</strong><span>Junk, leftovers and duplicates go to the Trash; restore them in Dolphin.</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><div><strong>Checked again before removal</strong><span>Files open in a program are skipped, and a log lists everything removed.</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-undo"/></svg><div><strong>Every change can be undone</strong><span>Settings are saved before they change, with an optional Snapper snapshot.</span></div></li>
+          <ul class="tech-chips" aria-label="Highlights">
+            <li class="chip"><span class="dot dot-blue"></span> Qt 6 &amp; Kirigami</li>
+            <li class="chip"><span class="dot dot-green"></span> <span data-i18n="chipSimulate">Simulate before cleaning</span></li>
+            <li class="chip"><span class="dot dot-purple"></span> <span data-i18n="chipLive">Live processes</span></li>
+            <li class="chip"><span class="dot dot-orange"></span> <span data-i18n="chipUndo">Every change can be undone</span></li>
           </ul>
         </div>
-        <div>
-          <div class="message warning" role="note"><svg class="icon" aria-hidden="true"><use href="#i-locked"/></svg><div><strong>Protected</strong><span>Main folders, SSH and GPG keys, Git internals, encrypted vaults, backup repositories and files in use. No remove button.</span><div class="path">~/.ssh · ~/Documents · ~/Projects/app/.git</div></div></div>
-          <div class="message info" role="note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><div><strong>Careful</strong><span>Mail and browser profiles, Wine prefixes, Steam, cloud-synced folders and Git projects. The reason is shown.</span><div class="path">~/.thunderbird · ~/.wine · ~/Nextcloud</div></div></div>
-          <div class="message positive" role="note"><svg class="icon" aria-hidden="true"><use href="#i-positive"/></svg><div><strong>Free to remove</strong><span>Caches, old builds, unfinished downloads and Trash items older than 30 days.</span><div class="path">~/.cache/thumbnails · ~/Downloads/setup.iso.crdownload</div></div></div>
+
+        <!-- Breeze Window Frame -->
+        <div class="breeze-window" role="region" aria-label="KTune preview">
+          <div class="breeze-titlebar">
+            <div class="titlebar-left">
+              <img src="icon.svg" alt="" width="18" height="18" />
+              <span class="titlebar-text">KTune</span>
+            </div>
+            <div class="titlebar-tabs" role="tablist" aria-label="App screens">
+              <button type="button" role="tab" aria-selected="true" class="win-tab active" data-screen="overview" data-i18n="tabOverview">Overview</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="cleanup" data-i18n="tabCleanup">Cleanup</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="processes" data-i18n="tabProcesses">Processes</button>
+              <button type="button" role="tab" aria-selected="false" class="win-tab" data-screen="startup" data-i18n="tabStartup">Startup</button>
+            </div>
+            <div class="titlebar-buttons" aria-hidden="true">
+              <span class="win-ctl win-min"></span>
+              <span class="win-ctl win-max"></span>
+              <span class="win-ctl win-close"></span>
+            </div>
+          </div>
+
+          <div class="breeze-viewport">
+            <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+              <img id="previewImage" data-shot="overview" src="screenshots/overview.png" width="1152" height="720" alt="KTune overview with a health score, vital signs and what to fix" />
+              <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="download">
-      <div class="wrap formcard-wrap">
+    <!-- Features Section -->
+    <section id="features" class="section">
+      <div class="container">
         <div class="section-head">
-          <h2>Get KTune</h2>
-          <p>Free to use at home and at work. Needs KDE Plasma 6 with KDE Frameworks 6.18 or newer.</p>
+          <span class="section-eyebrow" data-i18n="featEyebrow">Everything in one place</span>
+          <h2 data-i18n="featTitle">Storage, performance and diagnostics in a clean Kirigami interface</h2>
+          <p data-i18n="featSub">
+            Designed to feel like a native part of Plasma 6, following your theme, Breeze color scheme, fonts and icons.
+          </p>
         </div>
-        <div class="form-header">Arch Linux, CachyOS, EndeavourOS</div>
-        <div class="formcard">
-          <div class="form-row">
-            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
-            <div><strong>Download the package</strong><span class="sub">The <code>.pkg.tar.zst</code> file and <code>SHA256SUMS</code> from the latest release.</span></div>
-            <a class="btn suggested" href="https://github.com/MarleyS439/ktune/releases/latest"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Latest release</a>
+
+        <div class="cards-grid">
+          <article class="breeze-card accent-blue">
+            <div class="card-header">
+              <span class="card-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M14.5 3.5l-4 7M8 11l7 4-1.5 2.5C12 20 9.5 21 5 21c-.5-3 0-6 3-10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 data-i18n="f1Title">Cleanup You Can Simulate</h3>
+            </div>
+            <p data-i18n="f1Desc">
+              Caches, logs, package caches and old builds, sorted by safety. Simulate lists exactly what would be deleted, moved to the Trash or run as administrator, without asking for a password.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-purple">
+            <div class="card-header">
+              <span class="card-icon icon-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 data-i18n="f2Title">Junk &amp; Leftovers</h3>
+            </div>
+            <p data-i18n="f2Desc">
+              Unfinished downloads, .DS_Store and Thumbs.db, crash dumps, editor backups and folders left by removed apps. All of it goes to the Trash, so it can be restored.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-orange">
+            <div class="card-header">
+              <span class="card-icon icon-orange" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <h3 data-i18n="f3Title">Verified Duplicates</h3>
+            </div>
+            <p data-i18n="f3Desc">
+              Byte-by-byte comparison that skips app folders, caches, backups and vaults. KTune suggests which copy stays and checks again right before anything is moved.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-green">
+            <div class="card-header">
+              <span class="card-icon icon-green" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 data-i18n="f4Title">Live Processes</h3>
+            </div>
+            <p data-i18n="f4Desc">
+              CPU, memory and disk per second, read straight from /proc. The list pauses while the pointer is over it, so a row never moves away from your click.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-teal">
+            <div class="card-header">
+              <span class="card-icon icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4.5 17a8 8 0 1115 0M12 13l4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="13" r="1.4" fill="currentColor"/></svg>
+              </span>
+              <h3 data-i18n="f5Title">Reversible Tuning</h3>
+            </div>
+            <p data-i18n="f5Desc">
+              Power profile, sched_ext scheduler, swappiness, earlyoom, VA-API in browsers and Wi-Fi power saving. Every change is logged and can be undone one by one.
+            </p>
+          </article>
+
+          <article class="breeze-card accent-indigo">
+            <div class="card-header">
+              <span class="card-icon icon-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v4l2.5 2.5M9.5 3h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <h3 data-i18n="f6Title">Startup &amp; Diagnostics</h3>
+            </div>
+            <p data-i18n="f6Desc">
+              Boot time, the slowest services, login apps, temperatures, drives, battery wear, failed services, broken shortcuts and package integrity.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section id="safety" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="safeEyebrow">Safety first</span>
+          <h2 data-i18n="safeTitle">Built not to delete what matters</h2>
+          <p data-i18n="safeSub">Every item KTune offers to remove is rated first, and rated again right before it is touched.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h3 data-i18n="p1Title">Protected Items Stay Put</h3>
+            <p data-i18n-html="p1Desc">
+              Main folders, <code>.ssh</code> and <code>.gnupg</code>, Git internals, encrypted vaults, backup repositories and files in use have <strong>no remove button</strong>. Mail and browser profiles, Wine prefixes and cloud folders are marked careful, with the reason.
+            </p>
           </div>
-          <div class="form-row">
-            <svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg>
-            <div><strong>Check and install it</strong><span class="sub">In the folder where you saved both files:</span></div>
-            <pre>sha256sum -c SHA256SUMS --ignore-missing
-sudo pacman -U ktune-*-x86_64.pkg.tar.zst</pre>
+          <div class="pillar-card">
+            <h3 data-i18n="p2Title">Simulate, Then the Trash</h3>
+            <p data-i18n-html="p2Desc">
+              See the exact list before anything happens. Junk, leftovers and duplicates go to the <strong>Trash</strong>, files open in a program are skipped, and a log in <code>~/.local/share/ktune/clean-logs/</code> lists everything removed.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <h3 data-i18n="p3Title">Every Change Can Be Undone</h3>
+            <p data-i18n-html="p3Desc">
+              Settings are saved before they change and can be reverted one by one or all at once. Administrative actions go through <strong>polkit</strong> with a preview, and an optional Snapper snapshot is taken before system cleanup.
+            </p>
           </div>
         </div>
-        <div class="form-header">Other options</div>
-        <div class="formcard">
-          <div class="form-row">
-            <svg class="icon" aria-hidden="true"><use href="#i-simulate"/></svg>
-            <div><strong>Try it without changing anything</strong><span class="sub">Simulation mode opens KTune with sample data; no action touches your system.</span></div>
-            <pre>ktune --mock</pre>
+      </div>
+    </section>
+
+    <!-- More Screens Section -->
+    <section id="screens" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="scrEyebrow">More screens</span>
+          <h2 data-i18n="scrTitle">A closer look</h2>
+          <p data-i18n="scrSub">Click any screenshot to enlarge it. They follow the light or dark theme you pick at the top.</p>
+        </div>
+
+        <div class="screens-grid">
+          <figure class="screen-figure">
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="icon.svg" alt="" width="16" height="16" /><span class="titlebar-text" data-i18n="winDisk">KTune — Disk usage</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="disk-usage" src="screenshots/disk-usage.png" width="1152" height="720" loading="lazy" alt="Disk usage with partitions and the largest items, some protected" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <figcaption><strong data-i18n="s1Title">Disk usage</strong><span data-i18n="s1Desc">The largest items, old builds, old downloads and duplicates, each with a risk rating.</span></figcaption>
+          </figure>
+
+          <figure class="screen-figure">
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="icon.svg" alt="" width="16" height="16" /><span class="titlebar-text" data-i18n="winTuning">KTune — Tuning</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="tuning" src="screenshots/tuning.png" width="1152" height="720" loading="lazy" alt="Performance tuning with reversible profiles and settings" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <figcaption><strong data-i18n="s2Title">Tuning</strong><span data-i18n="s2Desc">Reversible profiles and settings, each in one place.</span></figcaption>
+          </figure>
+
+          <figure class="screen-figure">
+            <div class="breeze-window">
+              <div class="breeze-titlebar">
+                <div class="titlebar-left"><img src="icon.svg" alt="" width="16" height="16" /><span class="titlebar-text" data-i18n="winDiag">KTune — Diagnostics</span></div>
+                <div class="titlebar-buttons" aria-hidden="true"><span class="win-ctl"></span><span class="win-ctl"></span><span class="win-ctl win-close"></span></div>
+              </div>
+              <div class="breeze-viewport">
+                <button type="button" class="viewport-zoom" title="Enlarge screenshot" aria-label="Enlarge screenshot">
+                  <img data-shot="diagnostics" src="screenshots/diagnostics.png" width="1152" height="720" loading="lazy" alt="Diagnostics with errors since boot and broken shortcuts" />
+                  <span class="zoom-pill" data-i18n="zoomHint">Click to enlarge</span>
+                </button>
+              </div>
+            </div>
+            <figcaption><strong data-i18n="s3Title">Diagnostics</strong><span data-i18n="s3Desc">Errors since boot, broken shortcuts, package integrity and hardware health.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compatibility Section -->
+    <section id="compatibility" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="compatEyebrow">Compatibility</span>
+          <h2 data-i18n="compatTitle">Made for Plasma 6 on Linux</h2>
+        </div>
+
+        <div class="compat-table-wrap">
+          <table class="compat-table">
+            <thead>
+              <tr>
+                <th data-i18n="cColComponent">Layer / Integration</th>
+                <th data-i18n="cColDetails">Support</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Desktop &amp; Display</strong></td>
+                <td data-i18n="cRowDesktop">KDE Plasma 6 on Wayland and X11, with Breeze and your color scheme.</td>
+              </tr>
+              <tr>
+                <td><strong>Qt &amp; KDE Frameworks</strong></td>
+                <td>Qt &ge; 6.6 · KDE Frameworks &ge; 6.18 · Kirigami Addons &ge; 1.4 · C++20.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowDistroLabel">Distributions</strong></td>
+                <td data-i18n="cRowDistroVal">Ready-made package for Arch Linux and up-to-date derivatives (CachyOS, EndeavourOS). Other distributions can build the official source for their own use.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowOptLabel">Optional tools</strong></td>
+                <td data-i18n-html="cRowOptVal">polkit, systemd, NetworkManager, Snapper, <code>scx-scheds</code>, earlyoom, <code>pacman-contrib</code>. Features that need a missing tool are hidden, never broken.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowLangLabel">Languages</strong></td>
+                <td data-i18n-html="cRowLangVal">English and Brazilian Portuguese (<code>pt_BR</code>), fully translated with KDE <code>ki18n</code>.</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="cRowLicLabel">License</strong></td>
+                <td data-i18n="cRowLicVal">Proprietary, free to use at home and at work. Redistribution, modification and resale are not allowed.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Section -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="instEyebrow">Install</span>
+          <h2 data-i18n="instTitle">Get KTune for your system</h2>
+          <p data-i18n="instSub">
+            Packages are built by GitHub Actions on every release, with SHA-256 checksums.
+          </p>
+        </div>
+
+        <div class="install-box">
+          <div class="install-tabs" role="tablist" aria-label="Install methods">
+            <button type="button" role="tab" aria-selected="true" class="inst-tab active" data-install="arch">Arch Linux / CachyOS</button>
+            <button type="button" role="tab" aria-selected="false" class="inst-tab" data-install="mock" data-i18n="tabMock">Try it safely</button>
+            <button type="button" role="tab" aria-selected="false" class="inst-tab" data-install="source" data-i18n="tabSource">Source code (CMake)</button>
           </div>
-          <div class="form-row">
-            <svg class="icon" aria-hidden="true"><use href="#i-build"/></svg>
-            <div><strong>Other distributions</strong><span class="sub">Build the official source code for your own use, with CMake.</span></div>
-            <a class="btn" href="https://github.com/MarleyS439/ktune#build-install-and-test">Build from source</a>
+
+          <div class="install-pane active" id="pane-arch">
+            <div class="pane-head">
+              <div>
+                <h3>Arch Linux / CachyOS / EndeavourOS (<code>.pkg.tar.zst</code>)</h3>
+                <p data-i18n="archNote">Download the package and SHA256SUMS to the same folder, then check and install with pacman.</p>
+              </div>
+              <a href="https://github.com/MarleyS439/ktune/releases/download/v1.2.0/ktune-1.2.0-1-x86_64.pkg.tar.zst" class="breeze-btn breeze-btn-primary" data-i18n="btnDownloadArch">Download .pkg.tar.zst (v1.2.0)</a>
+            </div>
+            <div class="code-wrap">
+              <pre><code id="cmd-arch">sha256sum -c SHA256SUMS --ignore-missing
+sudo pacman -U ktune-1.2.0-1-x86_64.pkg.tar.zst</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-arch" data-i18n="btnCopy">Copy</button>
+            </div>
           </div>
-          <div class="form-row">
-            <svg class="icon" aria-hidden="true"><use href="#i-warning"/></svg>
-            <div><strong>Found a problem?</strong><span class="sub">Report bugs and ask for features on GitHub.</span></div>
-            <a class="btn" href="https://github.com/MarleyS439/ktune/issues">Open an issue</a>
+
+          <div class="install-pane" id="pane-mock">
+            <div class="pane-head">
+              <div>
+                <h3 data-i18n="mockTitle">Simulation mode</h3>
+                <p data-i18n="mockNote">Opens KTune with sample data. No action changes your system and your home folder is never scanned.</p>
+              </div>
+            </div>
+            <div class="code-wrap">
+              <pre><code id="cmd-mock">ktune --mock</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-mock" data-i18n="btnCopy">Copy</button>
+            </div>
+          </div>
+
+          <div class="install-pane" id="pane-source">
+            <div class="pane-head">
+              <div>
+                <h3>CMake + KDE Frameworks 6</h3>
+                <p data-i18n="srcNote">The license allows building the official, unmodified source code for your own use.</p>
+              </div>
+              <a href="https://github.com/MarleyS439/ktune/releases/download/v1.2.0/SHA256SUMS" class="breeze-btn breeze-btn-secondary">SHA256SUMS</a>
+            </div>
+            <div class="code-wrap">
+              <pre><code id="cmd-source">git clone https://github.com/MarleyS439/ktune.git
+cd ktune
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$HOME/.local"
+cmake --build build -j"$(nproc)"
+QT_QPA_PLATFORM=offscreen ctest --test-dir build --output-on-failure
+cmake --install build</code></pre>
+              <button type="button" class="copy-btn" data-copy="cmd-source" data-i18n="btnCopy">Copy</button>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>© 2026 MarleyS439 · KTune is proprietary software, free to use. <a href="https://github.com/MarleyS439/ktune/blob/main/LICENSE">License</a></span>
-      <nav aria-label="Footer">
-        <a href="https://marleys439.github.io/">All apps</a>
+  <!-- Footer -->
+  <footer class="plasma-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="icon.svg" alt="KTune" width="24" height="24" />
+        <span><strong>KTune</strong> · &copy; 2026 MarleyS439 · <span data-i18n="footLicense">Proprietary, free to use</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/MarleyS439/ktune" target="_blank" rel="noopener noreferrer" data-i18n="footRepo">Repository</a>
+        <a href="https://github.com/MarleyS439/ktune/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/MarleyS439/ktune/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+        <a href="https://github.com/MarleyS439/ktune/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footLicenseLink">License</a>
         <a href="https://marleys439.github.io/ktasks/">KTasks</a>
-        <a href="https://github.com/MarleyS439/ktune">GitHub</a>
-        <a href="https://github.com/MarleyS439/ktune/releases">Releases</a>
-      </nav>
-      <span class="fine">KTune is an independent project, not made by KDE. KDE® and Plasma® are trademarks of KDE e.V. Icons from the Breeze icon theme by the KDE Visual Design Group, LGPL-3.0-or-later.</span>
+        <a href="https://marleys439.github.io/" data-i18n="footApps">All apps</a>
+      </div>
+      <p class="footer-note" data-i18n="footNote">KTune is an independent project, not made by KDE. KDE® and Plasma® are trademarks of KDE e.V.</p>
     </div>
   </footer>
-  <script>
-    (function () {
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-      function select(tab, focus) {
-        tabs.forEach(function (t) {
-          var on = t === tab;
-          t.setAttribute('aria-selected', on);
-          t.tabIndex = on ? 0 : -1;
-          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-        });
-        if (focus) tab.focus();
-        tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-      }
-      tabs.forEach(function (tab, i) {
-        tab.addEventListener('click', function () { select(tab, false); });
-        tab.addEventListener('keydown', function (e) {
-          var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
-          if (j === null) return;
-          e.preventDefault();
-          select(tabs[(j + tabs.length) % tabs.length], true);
-        });
-      });
-    })();
-  </script>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged screenshot">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
