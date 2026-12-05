@@ -1,0 +1,11 @@
+[Global]
+IconName=io.github.marleys439.ktune
+Comment=KTune System Maintenance
+Comment[pt_BR]=Manutenção do sistema pelo KTune
+
+[Event/autopilotSummary]
+Name=Automatic cleanup result
+Name[pt_BR]=Resultado da limpeza automática
+Comment=Shows how much space was freed and warns when the disk is almost full
+Comment[pt_BR]=Mostra quanto espaço foi liberado e avisa quando o disco está quase cheio
+Action=Popup

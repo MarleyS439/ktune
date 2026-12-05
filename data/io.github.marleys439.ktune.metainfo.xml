@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component type="desktop-application">
+  <id>io.github.marleys439.ktune</id>
+  <name>KTune</name>
+  <name xml:lang="pt-BR">KTune</name>
+  <summary>Storage and performance optimizer with quick diagnostics for KDE Plasma</summary>
+  <summary xml:lang="pt-BR">Otimizador de armazenamento e desempenho, com diagnóstico rápido, para KDE Plasma</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://github.com/MarleyS439/ktune/blob/main/LICENSE</project_license>
+  <description>
+    <p>KTune is a native KDE Plasma 6 app that frees disk space, tunes performance, and finds what slows your system down, with a one-click fix for each problem.</p>
+    <p>It cleans caches and stale build folders, finds large files and exact duplicates, tunes power, CPU scheduler, memory and background load, speeds up startup, and diagnoses heat, drive and service problems. Every system change is recorded and can be reverted.</p>
+  </description>
+  <launchable type="desktop-id">io.github.marleys439.ktune.desktop</launchable>
+  <url type="homepage">https://github.com/MarleyS439/ktune</url>
+  <developer id="io.github.marleys439">
+    <name>MarleyS439</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>ktune</binary>
+  </provides>
+  <releases>
+    <release version="1.2.0" date="2026-12-05">
+      <description>
+        <p>Safer cleanup: main folders, keys, Git data, encrypted vaults, backups and files in use can no longer be removed, only what has been in the Trash for over 30 days is emptied by default, and every cleanup can be simulated first. New: junk files and leftovers of removed programs (moved to the Trash), a live process list, and duplicate search with a choice of which copy stays, checked byte by byte before removal.</p>
+        <p xml:lang="pt-BR">Limpeza mais segura: pastas principais, chaves, dados do Git, cofres criptografados, backups e arquivos em uso não podem mais ser removidos, só o que está na Lixeira há mais de 30 dias é esvaziado por padrão, e toda limpeza pode ser simulada antes. Novidades: lixo e sobras de programas removidos (vão para a Lixeira), lista de processos ao vivo e busca de duplicatas com escolha da cópia que fica, conferida byte a byte antes de remover.</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-12-03">
+      <description>
+        <p>Every list can now be searched, filtered by category and sorted. Messages were rewritten in plain language, and moving files to the Trash asks for confirmation first.</p>
+        <p xml:lang="pt-BR">Agora dá para pesquisar, filtrar por categoria e ordenar todas as listas. As mensagens foram reescritas em linguagem simples, e mover arquivos para a Lixeira pede confirmação antes.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-11-22">
+      <description>
+        <p>Initial release of KTune with System X-Ray, 3-level Smart Cleaner, Dev Artifact &amp; Exact Duplicate Analyzer, SCX/EarlyOOM/VA-API/Baloo Optimizer, Unified Startup Manager, and Weekly Autopilot.</p>
+      </description>
+    </release>
+  </releases>
+</component>

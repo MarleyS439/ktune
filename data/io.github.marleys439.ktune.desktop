@@ -1,0 +1,17 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Name=KTune
+Name[pt_BR]=KTune
+GenericName=Storage and Performance Optimizer
+GenericName[pt_BR]=Otimizador de Armazenamento e Desempenho
+Comment=Free disk space, speed up your system, and find and fix what slows it down
+Comment[pt_BR]=Libere espaço, acelere o sistema e encontre e corrija o que o deixa lento
+Exec=ktune
+Icon=io.github.marleys439.ktune
+Terminal=false
+Type=Application
+Categories=Qt;KDE;System;Monitor;
+Keywords=cleaner;optimizer;pacman;btrfs;scx;cache;startup;duplicates;
+Keywords[pt_BR]=limpeza;otimizador;pacman;btrfs;scx;cache;inicialização;duplicatas;
+StartupNotify=true
+SingleMainWindow=true

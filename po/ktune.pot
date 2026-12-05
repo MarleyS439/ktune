@@ -1,0 +1,4618 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the ktune package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ktune\n"
+"Report-Msgid-Bugs-To: https://github.com/MarleyS439/ktune/issues\n"
+"POT-Creation-Date: 2026-12-05 11:03-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/app/main.cpp:42
+#, kde-format
+msgid "Enter your password to allow KTune to change the system:"
+msgstr ""
+
+#: src/app/main.cpp:45
+#, kde-format
+msgid "KTune — Administrator password"
+msgstr ""
+
+#: src/app/main.cpp:60
+#, kde-format
+msgid "Password"
+msgstr ""
+
+#: src/app/main.cpp:80
+#, kde-format
+msgid "KTune"
+msgstr ""
+
+#: src/app/main.cpp:82
+#, kde-format
+msgid "Free up space, tune performance and fix what slows KDE Plasma down"
+msgstr ""
+
+#: src/app/main.cpp:84
+#, kde-format
+msgid "© 2026 MarleyS439"
+msgstr ""
+
+#: src/app/main.cpp:87
+#, kde-format
+msgid ""
+"Proprietary software. You may download and use it for free, but not "
+"redistribute, modify or sell it.\n"
+"\n"
+"Full terms: %1"
+msgstr ""
+
+#: src/app/main.cpp:96
+#, kde-format
+msgid "Run the automatic cleanup once and exit."
+msgstr ""
+
+#: src/app/main.cpp:97
+#, kde-format
+msgid "Open with sample data, without changing the system."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:36
+#, kde-format
+msgctxt "temperature"
+msgid "%1 °C"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:36 src/app/tunecontroller.cpp:58
+#: src/app/tunecontroller.cpp:93
+#, kde-format
+msgctxt "fallback"
+msgid "Not available"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:41
+#, kde-format
+msgctxt "duration"
+msgid "%1 s"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:41
+#, kde-format
+msgctxt "duration"
+msgid "%1 ms"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:47
+#, kde-format
+msgctxt "battery"
+msgid "charging"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:50
+#, kde-format
+msgctxt "battery"
+msgid "in use"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:53
+#, kde-format
+msgctxt "battery"
+msgid "full"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:56
+#, kde-format
+msgctxt "battery"
+msgid "plugged in, not charging"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:65
+#, kde-format
+msgctxt "activity"
+msgid "Cleanup"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:68
+#, kde-format
+msgctxt "activity"
+msgid "Quick clean"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:71
+#, kde-format
+msgctxt "activity"
+msgid "Automatic cleanup"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:74
+#, kde-format
+msgctxt "activity"
+msgid "Previous settings restored"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:77
+#, kde-format
+msgctxt "activity"
+msgid "Performance profile"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:103
+#, kde-format
+msgctxt "clean summary"
+msgid "Simulation: %1 would be freed. Nothing was changed."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:106
+#, kde-format
+msgctxt "clean summary"
+msgid "%1 item (%2) would go to the Trash."
+msgid_plural "%1 items (%2) would go to the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/tunecontroller.cpp:111
+#, kde-format
+msgctxt "clean summary"
+msgid "%2 freed in %1 item."
+msgid_plural "%2 freed in %1 items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/tunecontroller.cpp:115
+#, kde-format
+msgctxt "clean summary"
+msgid ""
+"%1 item (%2) moved to the Trash: restore it from there if needed; the space "
+"is freed when you empty the Trash."
+msgid_plural ""
+"%1 items (%2) moved to the Trash: restore them from there if needed; the "
+"space is freed when you empty the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/tunecontroller.cpp:120
+#, kde-format
+msgctxt "clean summary"
+msgid "%2 freed, but there was %1 problem. See the details below."
+msgid_plural "%2 freed, but there were %1 problems. See the details below."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/tunecontroller.cpp:125
+#, kde-format
+msgctxt "clean summary"
+msgid "%1 item was skipped because it is in use or protected."
+msgid_plural "%1 items were skipped because they are in use or protected."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/tunecontroller.cpp:227
+#, kde-format
+msgctxt "banner"
+msgid "Scan cancelled. The lists may be incomplete."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:245
+#, kde-format
+msgctxt "mock"
+msgid "Simulation, nothing was changed: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:272 src/app/tunecontroller.cpp:274
+#, kde-format
+msgctxt "power"
+msgid "%1 W"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:276
+#, kde-format
+msgctxt "power"
+msgid "on battery"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:276
+#, kde-format
+msgctxt "power"
+msgid "plugged in"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:409
+#, kde-format
+msgctxt "drive type"
+msgid "Hard disk"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:409
+#, kde-format
+msgctxt "drive type"
+msgid "SSD"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:586
+#, kde-format
+msgctxt "clean target"
+msgid "%1 item"
+msgid_plural "%1 items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/tunecontroller.cpp:610 src/app/tunecontroller.cpp:628
+#, kde-format
+msgctxt "percentage"
+msgid "%1%"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:614
+#, kde-format
+msgctxt "data rate"
+msgid "%1/s"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:633
+#, kde-format
+msgctxt "memory used of total"
+msgid "%1 of %2"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:768
+#, kde-format
+msgctxt "status"
+msgid "Checking the system…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:811
+#, kde-format
+msgctxt "status"
+msgid "Updating system information…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:830
+#, kde-format
+msgctxt "status"
+msgid "Analyzing Wi-Fi signal, DNS & open ports…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:845
+#, kde-format
+msgctxt "status"
+msgid "Testing DNS, IPv4 & IPv6 connectivity…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:872
+#, kde-format
+msgctxt "mock"
+msgid "the DNS of %1 would be automatic."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:935
+#, kde-format
+msgctxt "mock"
+msgid "the process %1 would be ended."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:938
+#, kde-format
+msgctxt "status"
+msgid "Ending the process…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:945
+#, kde-format
+msgctxt "proc"
+msgid "Asked the process to close (PID %1)."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:969
+#, kde-format
+msgctxt "status"
+msgid "Looking for broken shortcuts and links…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:991
+#, kde-format
+msgctxt "status"
+msgid "Checking the files of installed packages…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1006
+#, kde-format
+msgctxt "pkg"
+msgid "All package files are in place."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1007
+#, kde-format
+msgctxt "pkg"
+msgid "%1 package has missing files."
+msgid_plural "%1 packages have missing files."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/tunecontroller.cpp:1021
+#, kde-format
+msgctxt "mock"
+msgid "%1 would be removed."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1032
+#, kde-format
+msgctxt "integrity"
+msgid "Link removed: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1033
+#, kde-format
+msgctxt "integrity"
+msgid "Shortcut moved to the Trash: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1036
+#, kde-format
+msgctxt "integrity"
+msgid ""
+"Could not remove %1. Check whether you have permission to change this folder."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1047
+#, kde-format
+msgctxt "mock"
+msgid "the profile would be applied."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1050
+#, kde-format
+msgctxt "status"
+msgid "Applying the profile…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1076
+#, kde-format
+msgctxt "mock"
+msgid "the previous settings would be restored."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1079
+#, kde-format
+msgctxt "status"
+msgid "Restoring the previous settings…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1109
+#, kde-format
+msgctxt "status"
+msgid "Looking for files to clean…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1126
+#, kde-format
+msgctxt "status"
+msgid "Looking for large files, old builds and old downloads…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1175
+#, kde-format
+msgctxt "status"
+msgid "Comparing files to find duplicates…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1275 src/app/tunecontroller.cpp:1477
+#, kde-format
+msgctxt "mock"
+msgid "%1 would go to the Trash."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1281
+#, kde-format
+msgctxt "status"
+msgid "Checking the copies…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1281
+#, kde-format
+msgctxt "status"
+msgid "Checking the copies and moving them to the Trash…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1306 src/core/cleanengine.cpp:760
+#, kde-format
+msgctxt "clean log"
+msgid "Simulation: nothing below was changed."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1318
+#, kde-format
+msgctxt "clean log"
+msgid "Skipped %1: the copy that stays is missing or no longer the same."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1324 src/core/cleanengine.cpp:882
+#, kde-format
+msgctxt "clean log"
+msgid "Skipped %1: %2"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1333
+#, kde-format
+msgctxt "clean log"
+msgid "Skipped %1: its content changed since the scan."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1339 src/core/cleanengine.cpp:898
+#, kde-format
+msgctxt "clean log"
+msgid "Would move to the Trash: %1 (%2)"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1346 src/core/cleanengine.cpp:914
+#, kde-format
+msgctxt "clean log"
+msgid "Moved to Trash: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1348 src/core/cleanengine.cpp:916
+#, kde-format
+msgctxt "clean error"
+msgid "Failed to move to Trash: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1372
+#, kde-format
+msgctxt "status"
+msgid "Listing apps and services…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1437
+#, kde-format
+msgctxt "mock"
+msgid "Simulation: %1 would be freed. Nothing was deleted."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1441
+#, kde-format
+msgctxt "status"
+msgid "Simulating the cleanup…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1441 src/app/tunecontroller.cpp:1898
+#, kde-format
+msgctxt "status"
+msgid "Cleaning…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1481
+#, kde-format
+msgctxt "trash"
+msgid "This item no longer exists: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1486
+#, kde-format
+msgctxt "trash"
+msgid "%1 was not moved. %2"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1491
+#, kde-format
+msgctxt "trash"
+msgid "Moved to the Trash: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1494
+#, kde-format
+msgctxt "trash"
+msgid "Could not move to the Trash: %1"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1511
+#, kde-format
+msgctxt "banner"
+msgid ""
+"KInfoCenter is not installed. Install the kinfocenter package to see the "
+"hardware details."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1521
+#, kde-format
+msgctxt "mock"
+msgid "the CPU scheduler would change."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1524
+#, kde-format
+msgctxt "status"
+msgid "Changing the CPU scheduler…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1530
+#, kde-format
+msgctxt "banner"
+msgid "CPU scheduler changed."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1547
+#, kde-format
+msgctxt "mock"
+msgid "the power profile would change."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1551
+#, kde-format
+msgctxt "power"
+msgid "Power profile: %1."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1562
+#, kde-format
+msgctxt "mock"
+msgid "the freeze protection would change."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1565
+#, kde-format
+msgctxt "status"
+msgid "Changing the freeze protection…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1571
+#, kde-format
+msgctxt "banner"
+msgid "Freeze protection is on."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1571
+#, kde-format
+msgctxt "banner"
+msgid "Freeze protection is off."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1586
+#, kde-format
+msgctxt "mock"
+msgid "the wait for the network would change."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1589
+#, kde-format
+msgctxt "status"
+msgid "Changing the wait for the network…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1595
+#, kde-format
+msgctxt "banner"
+msgid "The boot will wait for the network."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1595
+#, kde-format
+msgctxt "banner"
+msgid "The boot will no longer wait for the network."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1610
+#, kde-format
+msgctxt "mock"
+msgid "the Wi-Fi power saving would change."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1613
+#, kde-format
+msgctxt "status"
+msgid "Changing the Wi-Fi power saving…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1619
+#, kde-format
+msgctxt "banner"
+msgid "Wi-Fi power saving is off."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1619
+#, kde-format
+msgctxt "banner"
+msgid "Wi-Fi power saving is back to the default."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1634
+#, kde-format
+msgctxt "mock"
+msgid "the browser settings would change."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1649
+#, kde-format
+msgctxt "mock"
+msgid "the file search settings would change."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1664
+#, kde-format
+msgctxt "mock"
+msgid "a snapshot would be created."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1667
+#, kde-format
+msgctxt "status"
+msgid "Creating the snapshot…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1673
+#, kde-format
+msgctxt "snapper"
+msgid "Snapshot created."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1715
+#, kde-format
+msgctxt "mock"
+msgid "%1 would be turned on or off."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1729
+#, kde-format
+msgctxt "status"
+msgid "Changing %1…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1806
+#, kde-format
+msgctxt "mock"
+msgid "the change would be undone."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1809
+#, kde-format
+msgctxt "status"
+msgid "Undoing the change…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1815
+#, kde-format
+msgctxt "banner"
+msgid "Change undone."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1835
+#, kde-format
+msgctxt "mock"
+msgid "all changes would be undone."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1838
+#, kde-format
+msgctxt "status"
+msgid "Undoing all changes…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1859
+#, kde-format
+msgctxt "mock"
+msgid "swappiness would be %1."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1862
+#, kde-format
+msgctxt "status"
+msgid "Setting swappiness to %1…"
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1883
+#, kde-format
+msgctxt "mock"
+msgid "the safe items would be cleaned."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1895
+#, kde-format
+msgctxt "clean"
+msgid ""
+"There is nothing to clean without a password. Open Storage to see the other "
+"items."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1943
+#, kde-format
+msgctxt "mock"
+msgid "the settings would be saved."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1958
+#, kde-format
+msgctxt "autopilot"
+msgid "Automatic cleanup is on, every Sunday at 10:00."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1958
+#, kde-format
+msgctxt "autopilot"
+msgid "Settings saved. Automatic cleanup is off."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1969
+#, kde-format
+msgctxt "mock"
+msgid "the automatic cleanup would run."
+msgstr ""
+
+#: src/app/tunecontroller.cpp:1972
+#, kde-format
+msgctxt "status"
+msgid "Running the automatic cleanup…"
+msgstr ""
+
+#: src/core/autopilot.cpp:103 src/core/autopilot.cpp:120
+#, kde-format
+msgctxt "error"
+msgid "Could not save the automatic cleanup: %1"
+msgstr ""
+
+#: src/core/autopilot.cpp:136
+#, kde-format
+msgctxt "error"
+msgid "systemd refused to schedule the automatic cleanup."
+msgstr ""
+
+#: src/core/autopilot.cpp:186
+#, kde-format
+msgctxt "autopilot"
+msgid "%1 freed."
+msgstr ""
+
+#: src/core/autopilot.cpp:188
+#, kde-format
+msgctxt "autopilot"
+msgid "The system disk is %1% full."
+msgstr ""
+
+#: src/core/autopilot.cpp:192
+#, kde-format
+msgctxt "autopilot"
+msgid "Open KTune to clean another %1 of system cache."
+msgstr ""
+
+#: src/core/boostmanager.cpp:35
+#, kde-format
+msgctxt "boost log"
+msgid "done"
+msgstr ""
+
+#: src/core/boostmanager.cpp:35
+#, kde-format
+msgctxt "boost log, setting: result"
+msgid "%1: %2"
+msgstr ""
+
+#: src/core/boostmanager.cpp:50
+#, kde-format
+msgctxt "boost"
+msgid "Everyday use"
+msgstr ""
+
+#: src/core/boostmanager.cpp:51
+#, kde-format
+msgctxt "boost"
+msgid "Balances speed, noise and battery."
+msgstr ""
+
+#: src/core/boostmanager.cpp:52
+#, kde-format
+msgctxt "tradeoff"
+msgid "None for everyday tasks."
+msgstr ""
+
+#: src/core/boostmanager.cpp:61
+#, kde-format
+msgctxt "boost"
+msgid "Development"
+msgstr ""
+
+#: src/core/boostmanager.cpp:62
+#, kde-format
+msgctxt "boost"
+msgid "Compiles faster without freezing the desktop. Pauses file indexing."
+msgstr ""
+
+#: src/core/boostmanager.cpp:63
+#, kde-format
+msgctxt "tradeoff"
+msgid ""
+"More fan noise and power use. New files don't show up in the search while it "
+"is active."
+msgstr ""
+
+#: src/core/boostmanager.cpp:72
+#, kde-format
+msgctxt "boost"
+msgid "Gaming"
+msgstr ""
+
+#: src/core/boostmanager.cpp:73
+#, kde-format
+msgctxt "boost"
+msgid ""
+"Steadier frame rate, with the processor at full speed. Pauses file indexing."
+msgstr ""
+
+#: src/core/boostmanager.cpp:74
+#, kde-format
+msgctxt "tradeoff"
+msgid "The most heat and power use. Keep the computer plugged in."
+msgstr ""
+
+#: src/core/boostmanager.cpp:83
+#, kde-format
+msgctxt "boost"
+msgid "Save battery"
+msgstr ""
+
+#: src/core/boostmanager.cpp:84
+#, kde-format
+msgctxt "boost"
+msgid ""
+"Slows the processor down for a quieter computer and longer battery life."
+msgstr ""
+
+#: src/core/boostmanager.cpp:85
+#, kde-format
+msgctxt "tradeoff"
+msgid "Heavy tasks take longer."
+msgstr ""
+
+#: src/core/boostmanager.cpp:153
+#, kde-format
+msgctxt "boost"
+msgid "Unknown profile: %1"
+msgstr ""
+
+#: src/core/boostmanager.cpp:170 src/core/boostmanager.cpp:223
+#, kde-format
+msgctxt "boost log"
+msgid "Power profile"
+msgstr ""
+
+#: src/core/boostmanager.cpp:182 src/core/boostmanager.cpp:234
+#, kde-format
+msgctxt "boost log"
+msgid "CPU scheduler"
+msgstr ""
+
+#: src/core/boostmanager.cpp:188
+#, kde-format
+msgctxt "boost log"
+msgid "File indexing: paused"
+msgstr ""
+
+#: src/core/boostmanager.cpp:191 src/core/boostmanager.cpp:238
+#, kde-format
+msgctxt "boost log"
+msgid "File indexing: resumed"
+msgstr ""
+
+#: src/core/boostmanager.cpp:206
+#, kde-format
+msgctxt "boost"
+msgid ""
+"Profile \"%1\" was only partly applied:\n"
+"%2"
+msgstr ""
+
+#: src/core/boostmanager.cpp:208
+#, kde-format
+msgctxt "boost"
+msgid ""
+"Profile \"%1\" applied. You can restore the previous settings at any time."
+msgstr ""
+
+#: src/core/boostmanager.cpp:215
+#, kde-format
+msgctxt "boost"
+msgid "No profile is active."
+msgstr ""
+
+#: src/core/boostmanager.cpp:238
+#, kde-format
+msgctxt "boost log"
+msgid "File indexing: could not be resumed"
+msgstr ""
+
+#. Keep the saved baseline so the user can retry the restore.
+#: src/core/boostmanager.cpp:246
+#, kde-format
+msgctxt "boost"
+msgid ""
+"Some settings could not be restored. They are still saved, so you can try "
+"again.\n"
+"%1"
+msgstr ""
+
+#: src/core/boostmanager.cpp:250
+#, kde-format
+msgctxt "boost"
+msgid "Previous settings restored."
+msgstr ""
+
+#: src/core/cleanengine.cpp:97 src/core/cleanengine.cpp:132
+#: src/core/cleanengine.cpp:886
+#, kde-format
+msgctxt "clean error"
+msgid "Safety block prevented removing: %1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:116 src/core/cleanengine.cpp:121
+#: src/core/cleanengine.cpp:138
+#, kde-format
+msgctxt "clean error"
+msgid "Could not delete: %1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:295
+#, kde-format
+msgctxt "clean target"
+msgid "Trash: items deleted more than %1 day ago"
+msgid_plural "Trash: items deleted more than %1 days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/cleanengine.cpp:296
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Deletes them for good. They have been in the Trash for a while, so you "
+"probably don't need them back."
+msgstr ""
+
+#: src/core/cleanengine.cpp:304
+#, kde-format
+msgctxt "clean target"
+msgid "Trash: items deleted in the last %1 day"
+msgid_plural "Trash: items deleted in the last %1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/cleanengine.cpp:305
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Deletes them for good. Until then you can still restore them from the Trash "
+"in Dolphin."
+msgstr ""
+
+#: src/core/cleanengine.cpp:363
+#, kde-format
+msgctxt "clean target"
+msgid "Image and video thumbnails"
+msgstr ""
+
+#: src/core/cleanengine.cpp:364
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Created again automatically when you open folders in Dolphin or an image "
+"viewer."
+msgstr ""
+
+#: src/core/cleanengine.cpp:379
+#, kde-format
+msgctxt "clean target"
+msgid "Plasma and graphics cache"
+msgstr ""
+
+#: src/core/cleanengine.cpp:380
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Compiled shaders and Plasma theme files, rebuilt when needed."
+msgstr ""
+
+#: src/core/cleanengine.cpp:406
+#, kde-format
+msgctxt "clean target"
+msgid "Browser cache"
+msgstr ""
+
+#: src/core/cleanengine.cpp:407
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Temporary files of Firefox, Chromium, Edge and Yandex. Logins, bookmarks and "
+"tabs are kept."
+msgstr ""
+
+#: src/core/cleanengine.cpp:414
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Left out because it is open: %1. Close it and scan again to include it."
+msgstr ""
+
+#: src/core/cleanengine.cpp:429
+#, kde-format
+msgctxt "clean target"
+msgid "AUR build files (paru and yay)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:430
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Leftovers from installing and updating AUR packages."
+msgstr ""
+
+#: src/core/cleanengine.cpp:449
+#, kde-format
+msgctxt "clean target"
+msgid "Crash reports (coredump)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:450
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Memory dumps saved when a program crashed. Only useful for debugging."
+msgstr ""
+
+#: src/core/cleanengine.cpp:468
+#, kde-format
+msgctxt "clean target"
+msgid "System logs (keep the latest 50 MB)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:469
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Deletes the oldest entries of the systemd journal."
+msgstr ""
+
+#: src/core/cleanengine.cpp:486
+#, kde-format
+msgctxt "clean target"
+msgid "Pacman cache: uninstalled packages"
+msgstr ""
+
+#: src/core/cleanengine.cpp:487
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Downloaded files of packages you no longer have installed."
+msgstr ""
+
+#: src/core/cleanengine.cpp:503
+#, kde-format
+msgctxt "clean target"
+msgid "Pacman cache: old versions (keep 2)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:504
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Keeps the 2 newest versions of each package, so you can still downgrade."
+msgstr ""
+
+#: src/core/cleanengine.cpp:520
+#, kde-format
+msgctxt "clean target"
+msgid "Pacman cache: keep only 1 version"
+msgstr ""
+
+#: src/core/cleanengine.cpp:521
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Also deletes the previous version, so you can no longer downgrade offline. "
+"The size is in addition to \"keep 2\"."
+msgstr ""
+
+#: src/core/cleanengine.cpp:543
+#, kde-format
+msgctxt "clean target"
+msgid "Unused Flatpak runtimes (%1)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:565
+#, kde-format
+msgctxt "clean target"
+msgid "Gradle cache"
+msgstr ""
+
+#: src/core/cleanengine.cpp:566
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Libraries in ~/.gradle/caches, downloaded again on the next build."
+msgstr ""
+
+#: src/core/cleanengine.cpp:568
+#, kde-format
+msgctxt "clean target"
+msgid "Cargo cache (Rust)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:569
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Crates in ~/.cargo/registry, downloaded again on the next build."
+msgstr ""
+
+#: src/core/cleanengine.cpp:571
+#, kde-format
+msgctxt "clean target"
+msgid "Python cache (pip and uv)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:572
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Packages in ~/.cache/uv and ~/.cache/pip, downloaded again when needed."
+msgstr ""
+
+#: src/core/cleanengine.cpp:574
+#, kde-format
+msgctxt "clean target"
+msgid "JetBrains IDE cache"
+msgstr ""
+
+#: src/core/cleanengine.cpp:575
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Indexes and logs in ~/.cache/JetBrains. Settings and plugins are kept; "
+"projects are indexed again."
+msgstr ""
+
+#: src/core/cleanengine.cpp:577
+#, kde-format
+msgctxt "clean target"
+msgid "Maven local repository"
+msgstr ""
+
+#: src/core/cleanengine.cpp:578
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Java libraries in ~/.m2/repository. Artifacts you installed only locally are "
+"lost."
+msgstr ""
+
+#: src/core/cleanengine.cpp:580
+#, kde-format
+msgctxt "clean target"
+msgid "Hugging Face models"
+msgstr ""
+
+#: src/core/cleanengine.cpp:581
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"AI models in ~/.cache/huggingface. They can be large to download again. "
+"Ollama models are not touched."
+msgstr ""
+
+#: src/core/cleanengine.cpp:625
+#, kde-format
+msgctxt "clean target"
+msgid "Python environment: %1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:625
+#, kde-format
+msgctxt "clean target"
+msgid "Old build: %1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:626
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Unchanged for %1 day · %2"
+msgid_plural "Unchanged for %1 days · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/cleanengine.cpp:628
+#, kde-format
+msgctxt "clean subtitle"
+msgid "Packages installed in it must be installed again."
+msgstr ""
+
+#: src/core/cleanengine.cpp:652
+#, kde-format
+msgctxt "clean target"
+msgid "Unfinished downloads"
+msgstr ""
+
+#: src/core/cleanengine.cpp:653
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Files ending in .part or .crdownload that were not touched for 3 days or "
+"more."
+msgstr ""
+
+#: src/core/cleanengine.cpp:654
+#, kde-format
+msgctxt "clean target"
+msgid "Files left by macOS and Windows"
+msgstr ""
+
+#: src/core/cleanengine.cpp:655
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+".DS_Store, Thumbs.db, desktop.ini and __MACOSX folders that came in copies "
+"and zip files."
+msgstr ""
+
+#: src/core/cleanengine.cpp:656
+#, kde-format
+msgctxt "clean target"
+msgid "Crash leftovers of programs"
+msgstr ""
+
+#: src/core/cleanengine.cpp:657
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Core dumps and crash logs (hs_err_pid, npm-debug.log) older than 7 days."
+msgstr ""
+
+#: src/core/cleanengine.cpp:658
+#, kde-format
+msgctxt "clean target"
+msgid "Backup and swap files of editors"
+msgstr ""
+
+#: src/core/cleanengine.cpp:659
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Files ending in ~ and .swp or .kate-swp left by editors. Check that none "
+"holds unsaved work."
+msgstr ""
+
+#: src/core/cleanengine.cpp:687
+#, kde-format
+msgctxt "clean target"
+msgid "Leftovers of %1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:689
+#, kde-format
+msgctxt "clean subtitle"
+msgid ""
+"Data of a Flatpak app that is no longer installed. Unchanged for %1 day · %2"
+msgid_plural ""
+"Data of a Flatpak app that is no longer installed. Unchanged for %1 days · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/cleanengine.cpp:691
+#, kde-format
+msgctxt "clean subtitle"
+msgid "No installed program has this name. Unchanged for %1 day · %2"
+msgid_plural "No installed program has this name. Unchanged for %1 days · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/cleanengine.cpp:711
+#, kde-format
+msgctxt "clean target"
+msgid "Orphaned packages (%1)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:756
+#, kde-format
+msgctxt "clean log"
+msgid "Nothing selected to clean."
+msgstr ""
+
+#: src/core/cleanengine.cpp:801
+#, kde-format
+msgctxt "clean log"
+msgid "Would run as administrator (after asking for your password):"
+msgstr ""
+
+#: src/core/cleanengine.cpp:813
+#, kde-format
+msgctxt "clean log"
+msgid "Asking for administrator authorization for system cleanup…"
+msgstr ""
+
+#: src/core/cleanengine.cpp:814
+#, kde-format
+msgctxt "sudo"
+msgid "Clean system caches, logs and packages"
+msgstr ""
+
+#: src/core/cleanengine.cpp:819
+#, kde-format
+msgctxt "clean log"
+msgid "Nothing was cleaned."
+msgstr ""
+
+#: src/core/cleanengine.cpp:825
+#, kde-format
+msgctxt "clean log"
+msgid ""
+"Snapshot failed; nothing was cleaned.\n"
+"%1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:826
+#, kde-format
+msgctxt "clean error"
+msgid "Could not create the pre-clean snapshot."
+msgstr ""
+
+#: src/core/cleanengine.cpp:837
+#, kde-format
+msgctxt "clean error"
+msgid "System cleanup failed (exit code %1)."
+msgstr ""
+
+#: src/core/cleanengine.cpp:862
+#, kde-format
+msgctxt "clean log"
+msgid "Would run: %1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:892
+#, kde-format
+msgctxt "clean log"
+msgid "Skipped %1: in use by %2."
+msgstr ""
+
+#: src/core/cleanengine.cpp:902
+#, kde-format
+msgctxt "clean log"
+msgid "Would delete: %1 (%2)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:903
+#, kde-format
+msgctxt "clean log"
+msgid "Would empty: %1 (%2)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:922
+#, kde-format
+msgctxt "clean log"
+msgid "Deleted: %1 (%2)"
+msgstr ""
+
+#: src/core/cleanengine.cpp:928
+#, kde-format
+msgctxt "clean log"
+msgid "Cleaned cache contents: %1"
+msgstr ""
+
+#: src/core/cleanengine.cpp:943
+#, kde-format
+msgctxt "clean log"
+msgid "The list of what was removed was saved to %1"
+msgstr ""
+
+#: src/core/integritychecker.cpp:90
+#, kde-format
+msgctxt "integrity"
+msgid "The file this link points to no longer exists."
+msgstr ""
+
+#: src/core/integritychecker.cpp:158 src/core/integritychecker.cpp:161
+#, kde-format
+msgctxt "integrity"
+msgid "The program is not installed: %1"
+msgstr ""
+
+#: src/core/netprobe.cpp:105
+#, kde-format
+msgctxt "net"
+msgid "Localhost only"
+msgstr ""
+
+#: src/core/netprobe.cpp:105
+#, kde-format
+msgctxt "net"
+msgid "All interfaces"
+msgstr ""
+
+#: src/core/netprobe.cpp:240
+#, kde-format
+msgctxt "wifi audit"
+msgid "Strict DoT with auto-DNS enabled can stall lookups."
+msgstr ""
+
+#: src/core/netprobe.cpp:243
+#, kde-format
+msgctxt "wifi audit"
+msgid "Remote Yandex DNS with strict DoT may increase latency."
+msgstr ""
+
+#: src/core/netprobe.cpp:295
+#, kde-format
+msgctxt "net diag"
+msgid "DNS resolution failed. Check active router or custom DNS servers."
+msgstr ""
+
+#: src/core/netprobe.cpp:297
+#, kde-format
+msgctxt "net diag"
+msgid ""
+"IPv4 works cleanly (%1 ms), but IPv6 timed out — dual-stack sites may stall "
+"before falling back."
+msgstr ""
+
+#: src/core/netprobe.cpp:299
+#, kde-format
+msgctxt "net diag"
+msgid "IPv6 (%1 ms) is noticeably slower than IPv4 (%2 ms)."
+msgstr ""
+
+#: src/core/netprobe.cpp:301
+#, kde-format
+msgctxt "net diag"
+msgid "DNS (%1 ms), IPv4 (%2 ms), and IPv6 (%3 ms) look healthy."
+msgstr ""
+
+#: src/core/netprobe.cpp:304
+#, kde-format
+msgctxt "net diag"
+msgid "No external TCP connectivity detected."
+msgstr ""
+
+#: src/core/optimizer.cpp:44
+#, kde-format
+msgctxt "error"
+msgid "%1 took too long to respond."
+msgstr ""
+
+#: src/core/optimizer.cpp:50 src/core/privilegeexec.cpp:87
+#, kde-format
+msgctxt "polkit"
+msgid "Cancelled. Nothing was changed."
+msgstr ""
+
+#: src/core/optimizer.cpp:54 src/core/optimizer.cpp:65
+#: src/core/oshistory.cpp:75
+#, kde-format
+msgctxt "status"
+msgid "Applied successfully."
+msgstr ""
+
+#: src/core/optimizer.cpp:54 src/core/optimizer.cpp:65
+#: src/core/oshistory.cpp:75
+#, kde-format
+msgctxt "status"
+msgid "The command failed without saying why."
+msgstr ""
+
+#: src/core/optimizer.cpp:60
+#, kde-format
+msgctxt "sudo"
+msgid "Change a system setting"
+msgstr ""
+
+#: src/core/optimizer.cpp:83
+#, kde-format
+msgctxt "error"
+msgid "Invalid scheduler or mode."
+msgstr ""
+
+#: src/core/optimizer.cpp:112
+#, kde-format
+msgctxt "power"
+msgid "Power saver"
+msgstr ""
+
+#: src/core/optimizer.cpp:115
+#, kde-format
+msgctxt "power"
+msgid "Performance"
+msgstr ""
+
+#: src/core/optimizer.cpp:118
+#, kde-format
+msgctxt "power"
+msgid "Balanced"
+msgstr ""
+
+#: src/core/optimizer.cpp:127
+#, kde-format
+msgctxt "error"
+msgid "Invalid power profile."
+msgstr ""
+
+#: src/core/optimizer.cpp:296
+#, kde-format
+msgctxt "vaapi"
+msgid "Some browser settings files could not be changed."
+msgstr ""
+
+#: src/core/optimizer.cpp:298
+#, kde-format
+msgctxt "vaapi"
+msgid ""
+"Video playback on the GPU is on for Firefox and Chromium. Restart the "
+"browser to apply."
+msgstr ""
+
+#: src/core/optimizer.cpp:299
+#, kde-format
+msgctxt "vaapi"
+msgid "Video playback on the GPU was turned off. Restart the browser to apply."
+msgstr ""
+
+#: src/core/optimizer.cpp:373
+#, kde-format
+msgctxt "baloo"
+msgid "Could not change the file search settings."
+msgstr ""
+
+#: src/core/optimizer.cpp:377
+#, kde-format
+msgctxt "baloo"
+msgid "File search now skips build and cache folders."
+msgstr ""
+
+#: src/core/oshistory.cpp:74
+#, kde-format
+msgctxt "sudo"
+msgid "Change or restore a system setting"
+msgstr ""
+
+#: src/core/oshistory.cpp:113
+#, kde-format
+msgctxt "scx"
+msgid "kernel default"
+msgstr ""
+
+#: src/core/oshistory.cpp:142
+#, kde-format
+msgctxt "rollback"
+msgid "Could not undo: the saved scheduler settings are invalid."
+msgstr ""
+
+#: src/core/oshistory.cpp:224
+#, kde-format
+msgctxt "vaapi"
+msgid ""
+"The previous video settings were restored. Restart the browser to apply."
+msgstr ""
+
+#: src/core/oshistory.cpp:236
+#, kde-format
+msgctxt "baloo"
+msgid "The previous file search settings were restored."
+msgstr ""
+
+#: src/core/oshistory.cpp:254
+#, kde-format
+msgctxt "net"
+msgid "Restored previous DNS settings on %1."
+msgstr ""
+
+#: src/core/oshistory.cpp:260
+#, kde-format
+msgctxt "error"
+msgid "Could not restore %1"
+msgstr ""
+
+#: src/core/oshistory.cpp:262 src/core/oshistory.cpp:273
+#: src/core/oshistory.cpp:281
+#, kde-format
+msgctxt "startup"
+msgid "%1 is back to how it was."
+msgstr ""
+
+#: src/core/oshistory.cpp:291
+#, kde-format
+msgctxt "rollback"
+msgid "This version of KTune cannot undo this change (%1)."
+msgstr ""
+
+#: src/core/oshistory.cpp:363 src/core/oshistory.cpp:366
+#: src/core/oshistory.cpp:369 src/core/oshistory.cpp:372
+#, kde-format
+msgctxt "history"
+msgid "Before: %1"
+msgstr ""
+
+#: src/core/oshistory.cpp:372
+#, kde-format
+msgctxt "service state"
+msgid "on"
+msgstr ""
+
+#: src/core/oshistory.cpp:372
+#, kde-format
+msgctxt "service state"
+msgid "off"
+msgstr ""
+
+#: src/core/oshistory.cpp:377
+#, kde-format
+msgctxt "history"
+msgid "Before: started at boot and was running"
+msgstr ""
+
+#: src/core/oshistory.cpp:377
+#, kde-format
+msgctxt "history"
+msgid "Before: started at boot, but was stopped"
+msgstr ""
+
+#: src/core/oshistory.cpp:378
+#, kde-format
+msgctxt "history"
+msgid "Before: was running, but did not start at boot"
+msgstr ""
+
+#: src/core/oshistory.cpp:378
+#, kde-format
+msgctxt "history"
+msgid "Before: off"
+msgstr ""
+
+#: src/core/oshistory.cpp:400
+#, kde-format
+msgctxt "history"
+msgid "Power profile: %1 → %2"
+msgstr ""
+
+#: src/core/oshistory.cpp:418
+#, kde-format
+msgctxt "history"
+msgid "CPU scheduler: %1 → %2"
+msgstr ""
+
+#: src/core/oshistory.cpp:441
+#, kde-format
+msgctxt "history"
+msgid "Freeze protection turned on (earlyoom)"
+msgstr ""
+
+#: src/core/oshistory.cpp:441
+#, kde-format
+msgctxt "history"
+msgid "Freeze protection turned off (earlyoom)"
+msgstr ""
+
+#: src/core/oshistory.cpp:462
+#, kde-format
+msgctxt "history"
+msgid "The boot now waits for the network"
+msgstr ""
+
+#: src/core/oshistory.cpp:462
+#, kde-format
+msgctxt "history"
+msgid "The boot no longer waits for the network"
+msgstr ""
+
+#: src/core/oshistory.cpp:481
+#, kde-format
+msgctxt "history"
+msgid "Wi-Fi power saving turned off"
+msgstr ""
+
+#: src/core/oshistory.cpp:481
+#, kde-format
+msgctxt "history"
+msgid "Wi-Fi power saving back to the default"
+msgstr ""
+
+#: src/core/oshistory.cpp:482 src/core/oshistory.cpp:550
+#, kde-format
+msgctxt "history"
+msgid "The previous settings file was saved."
+msgstr ""
+
+#: src/core/oshistory.cpp:482 src/core/oshistory.cpp:550
+#, kde-format
+msgctxt "history"
+msgid "There was no settings file before."
+msgstr ""
+
+#: src/core/oshistory.cpp:522
+#, kde-format
+msgctxt "history"
+msgid "Video playback on the GPU turned on in the browsers"
+msgstr ""
+
+#: src/core/oshistory.cpp:522
+#, kde-format
+msgctxt "history"
+msgid "Video playback on the GPU turned off in the browsers"
+msgstr ""
+
+#: src/core/oshistory.cpp:523
+#, kde-format
+msgctxt "history"
+msgid "The previous Firefox and Chromium settings were saved."
+msgstr ""
+
+#: src/core/oshistory.cpp:549
+#, kde-format
+msgctxt "history"
+msgid "File search now skips build folders"
+msgstr ""
+
+#: src/core/oshistory.cpp:596
+#, kde-format
+msgctxt "history"
+msgid "Reset Wi-Fi DNS to DHCP Auto (%1)"
+msgstr ""
+
+#: src/core/oshistory.cpp:597
+#, kde-format
+msgctxt "history"
+msgid "Previous DNS: %1 · DoT: %2"
+msgstr ""
+
+#: src/core/oshistory.cpp:602
+#, kde-format
+msgctxt "net"
+msgid "Reset DNS & DoT to router DHCP automatic on %1."
+msgstr ""
+
+#: src/core/oshistory.cpp:621
+#, kde-format
+msgctxt "history"
+msgid "Starts at login: %1"
+msgstr ""
+
+#: src/core/oshistory.cpp:621
+#, kde-format
+msgctxt "history"
+msgid "No longer starts at login: %1"
+msgstr ""
+
+#: src/core/oshistory.cpp:622
+#, kde-format
+msgctxt "history"
+msgid "The original startup file was saved."
+msgstr ""
+
+#: src/core/oshistory.cpp:625
+#, kde-format
+msgctxt "startup"
+msgid "%1 will start at login."
+msgstr ""
+
+#: src/core/oshistory.cpp:625
+#, kde-format
+msgctxt "startup"
+msgid "%1 will no longer start at login."
+msgstr ""
+
+#: src/core/oshistory.cpp:636 src/core/oshistory.cpp:651
+#, kde-format
+msgctxt "history"
+msgid "Service turned on: %1"
+msgstr ""
+
+#: src/core/oshistory.cpp:636 src/core/oshistory.cpp:651
+#, kde-format
+msgctxt "history"
+msgid "Service turned off: %1"
+msgstr ""
+
+#: src/core/oshistory.cpp:640 src/core/oshistory.cpp:655
+#, kde-format
+msgctxt "startup"
+msgid "%1 was turned on."
+msgstr ""
+
+#: src/core/oshistory.cpp:640 src/core/oshistory.cpp:655
+#, kde-format
+msgctxt "startup"
+msgid "%1 was turned off."
+msgstr ""
+
+#: src/core/oshistory.cpp:657
+#, kde-format
+msgctxt "error"
+msgid "This item cannot be changed."
+msgstr ""
+
+#: src/core/oshistory.cpp:675
+#, kde-format
+msgctxt "history"
+msgid "Swap usage (swappiness): %1 → %2"
+msgstr ""
+
+#: src/core/oshistory.cpp:683
+#, kde-format
+msgctxt "status"
+msgid "Swappiness set to %1."
+msgstr ""
+
+#: src/core/oshistory.cpp:702
+#, kde-format
+msgctxt "rollback"
+msgid "This change was already undone."
+msgstr ""
+
+#: src/core/oshistory.cpp:724
+#, kde-format
+msgctxt "rollback"
+msgid "There is nothing to undo."
+msgstr ""
+
+#: src/core/oshistory.cpp:726
+#, kde-format
+msgctxt "rollback"
+msgid "%1 change undone."
+msgid_plural "%1 changes undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/pathguard.cpp:271
+#, kde-format
+msgctxt "path risk"
+msgid "This is a main folder of the system."
+msgstr ""
+
+#: src/core/pathguard.cpp:280
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"This is a system folder. Remove it with the package manager, not by deleting "
+"files."
+msgstr ""
+
+#: src/core/pathguard.cpp:289
+#, kde-format
+msgctxt "path risk"
+msgid "This is already in the Trash."
+msgstr ""
+
+#: src/core/pathguard.cpp:292
+#, kde-format
+msgctxt "path risk"
+msgid "This is a main folder. Open it and choose what to delete inside it."
+msgstr ""
+
+#: src/core/pathguard.cpp:296 src/core/pathguard.cpp:305
+#, kde-format
+msgctxt "path risk"
+msgid "Holds keys or passwords."
+msgstr ""
+
+#: src/core/pathguard.cpp:299
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"Internal data of a Git repository. Deleting it breaks the project history."
+msgstr ""
+
+#: src/core/pathguard.cpp:308 src/core/pathguard.cpp:319
+#, kde-format
+msgctxt "path risk"
+msgid "Encrypted vault. Deleting it destroys everything stored in it."
+msgstr ""
+
+#: src/core/pathguard.cpp:311
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"Managed by Flatpak. Uninstall apps in Discover or with \"flatpak uninstall\"."
+msgstr ""
+
+#: src/core/pathguard.cpp:317
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"Part of a backup repository. Deleting files from it corrupts the backups; "
+"use the backup program instead."
+msgstr ""
+
+#: src/core/pathguard.cpp:321
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"Wine folder with installed Windows programs. Uninstall them through Wine or "
+"the launcher."
+msgstr ""
+
+#: src/core/pathguard.cpp:328 src/core/pathguard.cpp:331
+#, kde-format
+msgctxt "path risk"
+msgid "In use by %1 right now."
+msgstr ""
+
+#: src/core/pathguard.cpp:343
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"Part of an e-mail or browser profile. Prefer cleaning it from inside that "
+"program."
+msgstr ""
+
+#: src/core/pathguard.cpp:347
+#, kde-format
+msgctxt "path risk"
+msgid "Managed by Steam. Uninstall games through Steam."
+msgstr ""
+
+#: src/core/pathguard.cpp:351
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"Files of a program installed in your home folder. Removing them can break it."
+msgstr ""
+
+#: src/core/pathguard.cpp:355
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"An IDE installed by JetBrains Toolbox. Uninstall it through the Toolbox."
+msgstr ""
+
+#: src/core/pathguard.cpp:358
+#, kde-format
+msgctxt "path risk"
+msgid "Search index of Baloo. Use \"balooctl6 purge\" to rebuild it."
+msgstr ""
+
+#: src/core/pathguard.cpp:362
+#, kde-format
+msgctxt "path risk"
+msgid "Data of the Flatpak app %1. Deleting it resets the app."
+msgstr ""
+
+#: src/core/pathguard.cpp:366
+#, kde-format
+msgctxt "path risk"
+msgid "Synced with the cloud (%1): deleting it here also deletes it online."
+msgstr ""
+
+#: src/core/pathguard.cpp:371
+#, kde-format
+msgctxt "path risk"
+msgid "Inside the Git project %1."
+msgstr ""
+
+#: src/core/pathguard.cpp:374
+#, kde-format
+msgctxt "path risk"
+msgid ""
+"Inside a hidden folder, where programs keep their settings and data. Moving "
+"it can make programs stop working or lose information."
+msgstr ""
+
+#: src/core/pathguard.cpp:377
+#, kde-format
+msgctxt "path risk"
+msgid "A whole folder of your home folder."
+msgstr ""
+
+#: src/core/privilegeexec.cpp:65
+#, kde-format
+msgctxt "polkit"
+msgid "Program not found: %1"
+msgstr ""
+
+#: src/core/privilegeexec.cpp:74
+#, kde-format
+msgctxt "polkit"
+msgid "The password was not entered in time. Nothing was changed."
+msgstr ""
+
+#: src/core/privilegeexec.cpp:90
+#, kde-format
+msgctxt "polkit"
+msgid ""
+"Not authorized, so nothing was changed. The password may be wrong, or the "
+"account may be locked for a few minutes after several attempts."
+msgstr ""
+
+#: src/core/privilegeexec.cpp:105
+#, kde-format
+msgctxt "sudo"
+msgid "Could not open the password window."
+msgstr ""
+
+#: src/core/privilegeexec.cpp:109
+#, kde-format
+msgctxt "sudo"
+msgid "KTune — Administrator password"
+msgstr ""
+
+#: src/core/privilegeexec.cpp:111
+#, kde-format
+msgctxt "sudo"
+msgid "Enter your password to allow KTune to change the system:"
+msgstr ""
+
+#: src/core/privilegeexec.cpp:112
+#, kde-format
+msgctxt "sudo"
+msgid ""
+"Enter your password to allow:\n"
+"%1"
+msgstr ""
+
+#: src/core/privilegeexec.cpp:138
+#, kde-format
+msgctxt "sudo"
+msgid "The administrator command took too long to respond."
+msgstr ""
+
+#: src/core/privilegeexec.cpp:150
+#, kde-format
+msgctxt "sudo"
+msgid ""
+"Your account is temporarily locked after several failed password attempts. "
+"Wait about 10 minutes, or run \"faillock --reset\" in a terminal, then try "
+"again."
+msgstr ""
+
+#: src/core/privilegeexec.cpp:158
+#, kde-format
+msgctxt "sudo"
+msgid "The password was cancelled or is wrong. Nothing was changed."
+msgstr ""
+
+#: src/core/privilegeexec.cpp:183
+#, kde-format
+msgctxt "sudo"
+msgid ""
+"This action needs administrator access, but neither pkexec nor sudo is "
+"installed."
+msgstr ""
+
+#: src/core/processmonitor.cpp:269
+#, kde-format
+msgctxt "proc"
+msgid "This process cannot be ended (PID %1)."
+msgstr ""
+
+#: src/core/processmonitor.cpp:278
+#, kde-format
+msgctxt "proc"
+msgid "%1 is required by the desktop and cannot be ended."
+msgstr ""
+
+#: src/core/processmonitor.cpp:289
+#, kde-format
+msgctxt "sudo"
+msgid "End a process of another user (PID %1)"
+msgstr ""
+
+#: src/core/processmonitor.cpp:296
+#, kde-format
+msgctxt "proc"
+msgid "Could not end the process (PID %1), even as administrator."
+msgstr ""
+
+#: src/core/processmonitor.cpp:302
+#, kde-format
+msgctxt "proc"
+msgid "Could not end the process (PID %1). It may have already closed."
+msgstr ""
+
+#: src/core/servicemanager.cpp:367
+#, kde-format
+msgctxt "user systemd unit"
+msgid "Runs in the background for your user"
+msgstr ""
+
+#: src/core/servicemanager.cpp:391
+#, kde-format
+msgctxt "error"
+msgid "Could not read the startup file: %1"
+msgstr ""
+
+#: src/core/servicemanager.cpp:399
+#, kde-format
+msgctxt "error"
+msgid "Could not change the startup file: %1"
+msgstr ""
+
+#: src/core/servicemanager.cpp:411 src/core/servicemanager.cpp:433
+#: src/core/servicemanager.cpp:457
+#, kde-format
+msgctxt "error"
+msgid "Invalid service name: %1"
+msgstr ""
+
+#: src/core/servicemanager.cpp:444
+#, kde-format
+msgctxt "sudo"
+msgid "Change the system service %1"
+msgstr ""
+
+#: src/core/servicemanager.cpp:465
+#, kde-format
+msgctxt "sudo"
+msgid "Restore system service %1"
+msgstr ""
+
+#: src/core/sysprobe.cpp:91 src/core/sysprobe.cpp:94
+#, kde-format
+msgctxt "uptime"
+msgid "%1 h %2 min"
+msgstr ""
+
+#: src/core/sysprobe.cpp:91
+#, kde-format
+msgctxt "uptime"
+msgid "%1 day, %2"
+msgid_plural "%1 days, %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/sysprobe.cpp:96
+#, kde-format
+msgctxt "uptime"
+msgid "%1 min"
+msgstr ""
+
+#: src/core/sysprobe.cpp:338
+#, kde-format
+msgctxt "cpu vuln"
+msgid "%1 mitigated · %2 not affected · %3 exposed"
+msgstr ""
+
+#: src/core/sysprobe.cpp:538
+#, kde-format
+msgctxt "health check"
+msgid "Free disk space"
+msgstr ""
+
+#: src/core/sysprobe.cpp:539
+#, kde-format
+msgctxt "status"
+msgid "%1 is %2% full, with %3 free"
+msgstr ""
+
+#: src/core/sysprobe.cpp:540
+#, kde-format
+msgctxt "detail"
+msgid ""
+"With less than 10% free, the system slows down and updates can fail. Clean "
+"caches or look for large files."
+msgstr ""
+
+#: src/core/sysprobe.cpp:550
+#, kde-format
+msgctxt "health check"
+msgid "Weekly SSD maintenance (TRIM)"
+msgstr ""
+
+#: src/core/sysprobe.cpp:551
+#, kde-format
+msgctxt "status"
+msgid "Enabled"
+msgstr ""
+
+#: src/core/sysprobe.cpp:551
+#, kde-format
+msgctxt "status"
+msgid "Disabled"
+msgstr ""
+
+#: src/core/sysprobe.cpp:552
+#, kde-format
+msgctxt "detail"
+msgid "Keeps the SSD fast and reduces wear."
+msgstr ""
+
+#: src/core/sysprobe.cpp:558
+#, kde-format
+msgctxt "health check"
+msgid "File search and build folders"
+msgstr ""
+
+#: src/core/sysprobe.cpp:559
+#, kde-format
+msgctxt "status"
+msgid "Build folders are skipped"
+msgstr ""
+
+#: src/core/sysprobe.cpp:560
+#, kde-format
+msgctxt "status"
+msgid "Build folders are being indexed (index: %1)"
+msgstr ""
+
+#: src/core/sysprobe.cpp:561
+#, kde-format
+msgctxt "detail"
+msgid ""
+"Indexing node_modules, build and target uses disk and CPU for files you "
+"never search."
+msgstr ""
+
+#: src/core/sysprobe.cpp:569
+#, kde-format
+msgctxt "health check"
+msgid "Available memory"
+msgstr ""
+
+#: src/core/sysprobe.cpp:570
+#, kde-format
+msgctxt "status"
+msgid "%1 of %2 available"
+msgstr ""
+
+#: src/core/sysprobe.cpp:571
+#, kde-format
+msgctxt "detail"
+msgid ""
+"With less than 10% available, the system becomes slow. Close the programs "
+"that use the most memory."
+msgstr ""
+
+#: src/core/sysprobe.cpp:577
+#, kde-format
+msgctxt "health check"
+msgid "CPU temperature"
+msgstr ""
+
+#: src/core/sysprobe.cpp:578
+#, kde-format
+msgctxt "status"
+msgid "%1 °C"
+msgstr ""
+
+#: src/core/sysprobe.cpp:579
+#, kde-format
+msgctxt "detail"
+msgid ""
+"Above 90 °C the processor slows itself down. Look for programs using too "
+"much CPU, dust or a blocked fan."
+msgstr ""
+
+#: src/core/sysprobe.cpp:585
+#, kde-format
+msgctxt "health check"
+msgid "Protection against freezes (earlyoom)"
+msgstr ""
+
+#: src/core/sysprobe.cpp:586
+#, kde-format
+msgctxt "status"
+msgid "On, with the desktop protected"
+msgstr ""
+
+#: src/core/sysprobe.cpp:586
+#, kde-format
+msgctxt "status"
+msgid "On, but it may close the desktop itself"
+msgstr ""
+
+#: src/core/sysprobe.cpp:587
+#, kde-format
+msgctxt "status"
+msgid "Off"
+msgstr ""
+
+#: src/core/sysprobe.cpp:588
+#, kde-format
+msgctxt "detail"
+msgid ""
+"When memory runs out, closes the program using the most memory before "
+"everything freezes."
+msgstr ""
+
+#: src/core/sysprobe.cpp:594
+#, kde-format
+msgctxt "health check"
+msgid "CPU scheduler for desktop use (sched_ext)"
+msgstr ""
+
+#: src/core/sysprobe.cpp:595
+#, kde-format
+msgctxt "status"
+msgid "Using %1 (%2)"
+msgstr ""
+
+#: src/core/sysprobe.cpp:595
+#, kde-format
+msgctxt "status"
+msgid "Kernel default"
+msgstr ""
+
+#: src/core/sysprobe.cpp:596
+#, kde-format
+msgctxt "detail"
+msgid "Keeps the desktop responsive while heavy tasks run."
+msgstr ""
+
+#: src/core/sysprobe.cpp:602
+#, kde-format
+msgctxt "health check"
+msgid "Video playback on the GPU (VA-API)"
+msgstr ""
+
+#: src/core/sysprobe.cpp:603
+#, kde-format
+msgctxt "status"
+msgid "On in the browser"
+msgstr ""
+
+#: src/core/sysprobe.cpp:603
+#, kde-format
+msgctxt "status"
+msgid "Available, but off in the browser"
+msgstr ""
+
+#: src/core/sysprobe.cpp:604
+#, kde-format
+msgctxt "detail"
+msgid "Playing video on the GPU saves power and keeps the computer cool."
+msgstr ""
+
+#: src/core/sysprobe.cpp:613
+#, kde-format
+msgctxt "health check"
+msgid "Wi-Fi power saving"
+msgstr ""
+
+#: src/core/sysprobe.cpp:614
+#, kde-format
+msgctxt "status"
+msgid "Off, for a stable connection"
+msgstr ""
+
+#: src/core/sysprobe.cpp:615
+#, kde-format
+msgctxt "status"
+msgid "Turned off, but still active until the Wi-Fi reconnects"
+msgstr ""
+
+#: src/core/sysprobe.cpp:616
+#, kde-format
+msgctxt "status"
+msgid "On, which can cause lag"
+msgstr ""
+
+#: src/core/sysprobe.cpp:617
+#, kde-format
+msgctxt "detail"
+msgid "On some Wi-Fi cards, power saving causes lag and packet loss."
+msgstr ""
+
+#: src/core/sysprobe.cpp:624
+#, kde-format
+msgctxt "health check"
+msgid "Boot time"
+msgstr ""
+
+#: src/core/sysprobe.cpp:625
+#, kde-format
+msgctxt "status"
+msgid "The last boot took %1"
+msgstr ""
+
+#: src/core/sysprobe.cpp:626
+#, kde-format
+msgctxt "detail"
+msgid "Turn off apps and services you don't need to start faster."
+msgstr ""
+
+#: src/core/sysprobe.cpp:632
+#, kde-format
+msgctxt "health check"
+msgid "Waiting for the network at boot"
+msgstr ""
+
+#: src/core/sysprobe.cpp:633
+#, kde-format
+msgctxt "status"
+msgid "The boot waits for the network"
+msgstr ""
+
+#: src/core/sysprobe.cpp:633
+#, kde-format
+msgctxt "status"
+msgid "The boot does not wait"
+msgstr ""
+
+#: src/core/sysprobe.cpp:634
+#, kde-format
+msgctxt "detail"
+msgid ""
+"Waiting can add several seconds to the boot. Without it, the Wi-Fi still "
+"connects normally."
+msgstr ""
+
+#: src/core/sysprobe.cpp:642
+#, kde-format
+msgctxt "health check"
+msgid "Failed services"
+msgstr ""
+
+#: src/core/sysprobe.cpp:643
+#, kde-format
+msgctxt "status"
+msgid "None"
+msgstr ""
+
+#: src/core/sysprobe.cpp:643
+#, kde-format
+msgctxt "status"
+msgid "%1 service failed to start"
+msgid_plural "%1 services failed to start"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/core/sysprobe.cpp:644
+#, kde-format
+msgctxt "detail"
+msgid "All services started normally."
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:13
+msgctxt "@title"
+msgid "Disk Usage"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:103
+msgctxt "age of a file"
+msgid "changed today"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:103
+msgctxt "age of a file"
+msgid "changed %1 day ago"
+msgid_plural "changed %1 days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/AnalyzerPage.qml:131
+msgctxt "@action:button"
+msgid "Find Large Files"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:142
+msgctxt "@action:button"
+msgid "Find Duplicates"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:158
+msgctxt "@info"
+msgid "%1 copy selected · frees %2 when the Trash is emptied"
+msgid_plural "%1 copies selected · free %2 when the Trash is emptied"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/AnalyzerPage.qml:160
+msgctxt "@info"
+msgid "Tick the copies to remove. The copy marked to stay is never touched."
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:165
+msgctxt "@action:button"
+msgid "Select Extra Copies"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:166
+msgctxt "@info:tooltip"
+msgid "Tick every copy except the one that stays, in the groups shown"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:173
+msgctxt "@action:button"
+msgid "Clear"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:179 src/app/qml/CleanerPage.qml:104
+msgctxt "@action:button"
+msgid "Simulate"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:180
+msgctxt "@info:tooltip"
+msgid "Check the copies and show what would happen, without changing anything"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:187
+msgctxt "@action:button"
+msgid "Move to Trash…"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:207
+msgctxt "@title"
+msgid "Partitions"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:216
+msgctxt "col"
+msgid "Folder"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:217
+msgctxt "col"
+msgid "Device"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:218
+msgctxt "col"
+msgid "Type"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:219 src/app/qml/DiagnosticsPage.qml:361
+msgctxt "col"
+msgid "Size"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:220
+msgctxt "col"
+msgid "Free"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:221
+msgctxt "col"
+msgid "Usage"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:269 src/app/qml/AnalyzerPage.qml:422
+#: src/app/qml/AnalyzerPage.qml:533
+msgctxt "@info:tooltip"
+msgid "Open folder"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:287
+msgctxt "@label:textbox"
+msgid "Look in:"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:291
+msgctxt "@info:placeholder"
+msgid "Your home folder"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:296
+msgctxt "@action:button"
+msgid "Choose…"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:305
+msgctxt "@title:tab"
+msgid "Largest (%1)"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:305
+msgctxt "@title:tab"
+msgid "Largest"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:306
+msgctxt "@title:tab"
+msgid "Old builds (%1)"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:306
+msgctxt "@title:tab"
+msgid "Old builds"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:307
+msgctxt "@title:tab"
+msgid "Old downloads (%1)"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:307
+msgctxt "@title:tab"
+msgid "Old downloads"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:308
+msgctxt "@title:tab"
+msgid "Duplicates (%1)"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:308
+msgctxt "@title:tab"
+msgid "Duplicates"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:315
+msgctxt "@label:listbox"
+msgid "Compare files over:"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:319
+msgctxt "@label:listbox"
+msgid "Smallest file to compare"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:324
+msgctxt "@option:check"
+msgid "Include hidden folders"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:327
+msgctxt "@info:tooltip"
+msgid ""
+"Hidden folders hold programs' data. Program folders, caches, the Trash and "
+"backups are always left out."
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:333
+msgctxt "@action:button"
+msgid "Search Again"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:333
+msgctxt "@action:button"
+msgid "Search"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:342 src/app/qml/CleanerPage.qml:135
+#: src/app/qml/DiagnosticsPage.qml:173
+msgctxt "@info:placeholder"
+msgid "Search by name or folder…"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:344 src/app/qml/CleanerPage.qml:137
+#: src/app/qml/DiagnosticsPage.qml:84 src/app/qml/DiagnosticsPage.qml:175
+#: src/app/qml/ProcessesPage.qml:157 src/app/qml/StartupPage.qml:145
+msgctxt "filter"
+msgid "All"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:345
+msgctxt "filter"
+msgid "Folders"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:346
+msgctxt "filter"
+msgid "Files"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:349
+msgctxt "sort"
+msgid "Most space to free"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:350 src/app/qml/AnalyzerPage.qml:354
+#: src/app/qml/CleanerPage.qml:147 src/app/qml/ProcessesPage.qml:167
+#: src/app/qml/StartupPage.qml:153
+msgctxt "sort"
+msgid "Name"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:352 src/app/qml/CleanerPage.qml:146
+msgctxt "sort"
+msgid "Largest first"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:353
+msgctxt "sort"
+msgid "Oldest first"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:363
+msgctxt "size filter"
+msgid "Any size"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:363
+msgctxt "size filter"
+msgid "Over 10 MiB"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:363
+msgctxt "size filter"
+msgid "Over 100 MiB"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:363
+msgctxt "size filter"
+msgid "Over 1 GiB"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:364
+msgctxt "@label:listbox"
+msgid "Minimum size"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:390
+msgctxt "folder of a file · its age"
+msgid "%1 · %2"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:398 src/app/qml/AnalyzerPage.qml:515
+#: src/app/qml/ProcessesPage.qml:265
+msgctxt "badge"
+msgid "Protected"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:404 src/app/qml/AnalyzerPage.qml:515
+msgctxt "badge"
+msgid "Careful"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:413
+msgctxt "@info:tooltip"
+msgid "See what is inside"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:433
+msgctxt "@info:tooltip"
+msgid "Move to Trash…"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:460
+msgctxt "@info"
+msgid "%1 copy of %2 · frees up to %3"
+msgid_plural "%1 copies of %2 · frees up to %3"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/AnalyzerPage.qml:467
+msgctxt "@info:tooltip"
+msgid "Tick every copy except the one that stays"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:486
+msgctxt "@option:check"
+msgid "Move %1 to the Trash"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:499
+msgctxt "folder · date changed"
+msgid "%1 · %2"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:507
+msgctxt "badge, the copy to keep"
+msgid "Stays (suggested)"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:507
+msgctxt "badge, the copy to keep"
+msgid "Stays"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:510
+msgctxt "@info:tooltip"
+msgid ""
+"Suggested because it is in a personal folder, its name does not look like a "
+"copy, or it is the oldest."
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:525
+msgctxt "@info:tooltip"
+msgid "Keep this copy instead"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:558
+msgctxt "@info"
+msgid "Scanning…"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:559
+msgctxt "@info"
+msgid "No duplicate files found"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:559
+msgctxt "@info"
+msgid "Find identical files"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:560
+msgctxt "@info"
+msgid "See what takes up the most space"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:561
+msgctxt "@info"
+msgid "No build folders unused for more than 14 days"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:562
+msgctxt "@info"
+msgid "No downloads older than 60 days"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:563
+msgctxt "@info"
+msgid "No large files found"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:565
+msgctxt "@info"
+msgid ""
+"Compares the content of your files, byte by byte. Program folders, caches, "
+"builds, the Trash and backups are left out. It can take a few minutes."
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:569
+msgctxt "@action:button"
+msgid "Start Scan"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:577
+msgctxt "@title:window"
+msgid "Choose the folder to analyze"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:591
+msgctxt "@title:window"
+msgid "Move to the Trash?"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:593
+msgctxt "@info"
+msgid ""
+"%1 (%2)\n"
+"\n"
+"Be careful: %3"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:594
+msgctxt "@info"
+msgid ""
+"%1 (%2)\n"
+"\n"
+"The space is only freed when you empty the Trash."
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:600 src/app/qml/AnalyzerPage.qml:620
+#: src/app/qml/DiagnosticsPage.qml:217
+msgctxt "@action:button"
+msgid "Move to Trash"
+msgstr ""
+
+#: src/app/qml/AnalyzerPage.qml:613
+msgctxt "@title:window"
+msgid "Move %1 copy to the Trash?"
+msgid_plural "Move %1 copies to the Trash?"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/AnalyzerPage.qml:614
+msgctxt "@info"
+msgid ""
+"Each copy is compared again, byte by byte, with the copy that stays. A copy "
+"that changed or is in use is skipped. You can restore them from the Trash; "
+"%1 is freed when you empty it."
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:12
+msgctxt "@title"
+msgid "Cleanup"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:44
+msgctxt "@action:button"
+msgid "Scan Again"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:50
+msgctxt "@action:button"
+msgid "Select"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:54
+msgctxt "@action:inmenu"
+msgid "Only safe items"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:59
+msgctxt "@action:inmenu"
+msgid "Safe and development items"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:64
+msgctxt "@action:inmenu"
+msgid "Everything in the list below"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:69
+msgctxt "@action:inmenu"
+msgid "Nothing"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:90
+msgctxt "@info"
+msgid "Nothing selected"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:91
+msgctxt "@info"
+msgid "%1 item selected · %2"
+msgid_plural "%1 items selected · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/CleanerPage.qml:99
+msgctxt "@info"
+msgid "%1 of them is hidden by the filter"
+msgid_plural "%1 of them are hidden by the filter"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/CleanerPage.qml:105
+msgctxt "@info:tooltip"
+msgid ""
+"List what would be deleted or moved to the Trash, without changing anything "
+"and without asking for a password"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:113
+msgctxt "@action:button"
+msgid "Clean Selected…"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:129
+msgctxt "@info"
+msgid ""
+"Choose what to clean. Logins, browser sessions, Git repositories and "
+"personal settings are never touched. Junk files and leftovers go to the "
+"Trash, so you can still restore them. Use Simulate to see the exact list "
+"first."
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:138
+msgctxt "filter"
+msgid "Safe"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:139
+msgctxt "filter"
+msgid "Development"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:140
+msgctxt "filter"
+msgid "Review first"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:141
+msgctxt "filter"
+msgid "Junk and leftovers"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:142
+msgctxt "filter"
+msgid "Needs password"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:143
+msgctxt "filter"
+msgid "Selected"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:197
+msgctxt "@action:button"
+msgid "Show %1 path"
+msgid_plural "Show %1 paths"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/CleanerPage.qml:215
+msgctxt "@info"
+msgid "…and %1 more"
+msgid_plural "…and %1 more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/CleanerPage.qml:222
+msgctxt "badge"
+msgid "Goes to Trash"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:223
+msgctxt "@info:tooltip"
+msgid ""
+"Moved to the Trash instead of deleted, so it can be restored. The space is "
+"freed when the Trash is emptied."
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:227
+msgctxt "badge"
+msgid "Needs password"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:230
+msgctxt "badge"
+msgid "Safe"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:231
+msgctxt "badge"
+msgid "Development"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:231
+msgctxt "badge"
+msgid "Review first"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:252
+msgctxt "@info"
+msgid "Looking for files to clean…"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:252
+msgctxt "@info"
+msgid "Nothing to clean right now"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:258
+msgctxt "@title:window"
+msgid "Clean the selected items?"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:265
+msgctxt "@action:button"
+msgid "Simulate First"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:273
+msgctxt "@action:button"
+msgid "Clean %1"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:287
+msgctxt "@info"
+msgid "Moved to the Trash (can be restored):"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:309
+msgctxt "@info"
+msgid "Deleted permanently (they don't go to the Trash):"
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:330
+msgctxt "@info"
+msgid ""
+"The items with a warning may be hard to get back. Make sure you don't need "
+"them."
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:337
+#: src/app/qml/components/AdminConfirmDialog.qml:85
+msgctxt "@info"
+msgid "Your password will be requested next."
+msgstr ""
+
+#: src/app/qml/CleanerPage.qml:343
+msgctxt "@option:check"
+msgid "Create a system snapshot first (recommended)"
+msgstr ""
+
+#: src/app/qml/components/AdminConfirmDialog.qml:19
+msgctxt "@title:window"
+msgid "Confirm change"
+msgstr ""
+
+#: src/app/qml/components/AdminConfirmDialog.qml:27
+msgctxt "@action:button"
+msgid "Continue…"
+msgstr ""
+
+#: src/app/qml/components/AdminConfirmDialog.qml:27
+msgctxt "@action:button"
+msgid "Continue"
+msgstr ""
+
+#: src/app/qml/components/AdminConfirmDialog.qml:60
+msgctxt "cmd"
+msgid "What will run:"
+msgstr ""
+
+#: src/app/qml/components/ExecLogDialog.qml:15
+msgctxt "@title:window"
+msgid "Simulation: nothing was changed"
+msgstr ""
+
+#: src/app/qml/components/ExecLogDialog.qml:16
+msgctxt "@title:window"
+msgid "Cleanup finished with problems"
+msgstr ""
+
+#: src/app/qml/components/ExecLogDialog.qml:16
+msgctxt "@title:window"
+msgid "Cleanup finished"
+msgstr ""
+
+#: src/app/qml/components/ExecLogDialog.qml:46
+msgctxt "@action:button"
+msgid "Details"
+msgstr ""
+
+#: src/app/qml/components/FilterBar.qml:76
+msgctxt "@label:listbox"
+msgid "Sort by"
+msgstr ""
+
+#: src/app/qml/components/FilterBar.qml:108
+msgctxt "@info how many list items match the filter"
+msgid "Showing %1 of %2"
+msgstr ""
+
+#: src/app/qml/components/FilterBar.qml:116
+#: src/app/qml/components/NoMatches.qml:19
+msgctxt "@action:button"
+msgid "Clear filters"
+msgstr ""
+
+#: src/app/qml/components/FilterChip.qml:13
+msgctxt "filter name and number of items"
+msgid "%1 (%2)"
+msgstr ""
+
+#: src/app/qml/components/NoMatches.qml:15
+msgctxt "@info"
+msgid "No item matches the filter"
+msgstr ""
+
+#: src/app/qml/components/NoMatches.qml:16
+msgctxt "@info"
+msgid "There is %1 hidden item."
+msgid_plural "There are %1 hidden items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/components/ShowMoreButton.qml:18
+msgctxt "@action:button"
+msgid "Show %1 more"
+msgid_plural "Show %1 more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/components/StackedMemoryBar.qml:57
+msgctxt "memory"
+msgid "In use: %1"
+msgstr ""
+
+#: src/app/qml/components/StackedMemoryBar.qml:64
+msgctxt "memory"
+msgid "Cache, freed when needed: %1"
+msgstr ""
+
+#: src/app/qml/components/StackedMemoryBar.qml:71
+msgctxt "memory"
+msgid "Free: %1"
+msgstr ""
+
+#: src/app/qml/components/StackedMemoryBar.qml:80
+msgctxt "memory"
+msgid "Compressed: %1 in %2"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:16
+msgctxt "@title"
+msgid "System Health"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:22
+msgctxt "@info"
+msgid "%1 · service of your user"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:22
+msgctxt "@info"
+msgid "%1 · system service"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:28
+msgctxt "time · log message"
+msgid "%1 · %2"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:47 src/app/qml/PerformancePage.qml:70
+#: src/app/qml/StartupPage.qml:40
+msgctxt "@action:button"
+msgid "Refresh"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:53
+msgctxt "@action:button"
+msgid "All Hardware Details"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:67
+msgctxt "@title"
+msgid "Failed services and errors since the boot"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:77
+msgctxt "@info"
+msgid "No problems found."
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:77
+msgctxt "@info"
+msgid "Checking…"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:82
+msgctxt "@info:placeholder"
+msgid "Search by service or message…"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:85
+msgctxt "filter"
+msgid "Failed services"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:86
+msgctxt "filter"
+msgid "Logged errors"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:132
+msgctxt "@info, %1 is a command"
+msgid "To see why, run in a terminal: %1"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:138
+msgctxt "badge, how many times an error repeated"
+msgid "%1 times"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:154
+msgctxt "@title"
+msgid "Broken shortcuts and links"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:157 src/app/qml/DiagnosticsPage.qml:238
+#: src/app/qml/OverviewPage.qml:50
+msgctxt "@action:button"
+msgid "Check Again"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:157 src/app/qml/DiagnosticsPage.qml:238
+msgctxt "@action:button"
+msgid "Check"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:166
+msgctxt "@info"
+msgid "No broken shortcuts or links."
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:167
+msgctxt "@info"
+msgid ""
+"Finds menu entries of programs you removed and links to files that no longer "
+"exist."
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:176
+msgctxt "filter"
+msgid "Shortcuts"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:177
+msgctxt "filter"
+msgid "Links"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:207
+msgctxt "reason (missing file)"
+msgid "%1 (%2)"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:214
+msgctxt "badge"
+msgid "Shortcut"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:214
+msgctxt "badge"
+msgid "Link"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:217
+msgctxt "@action:button"
+msgid "Remove Link"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:235
+msgctxt "@title"
+msgid "Files of installed packages"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:247
+msgctxt "@info"
+msgid "All package files are in place."
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:248
+msgctxt "@info"
+msgid "Finds packages with missing files. It takes about a minute."
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:255
+msgctxt "@info"
+msgid "Reinstalling a package brings its missing files back."
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:261
+msgctxt "@info:placeholder"
+msgid "Search by package or file…"
+msgstr ""
+
+#. align with full-width cards
+#: src/app/qml/DiagnosticsPage.qml:292
+msgctxt "@title:group"
+msgid "Processor"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:297
+msgctxt "@label"
+msgid "Processor"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:298
+msgctxt "cpu"
+msgid "%1 cores and %2 threads · %3"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:303
+msgctxt "@label"
+msgid "Speed"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:308
+msgctxt "turbo"
+msgid "on"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:308
+msgctxt "turbo"
+msgid "off"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:304
+msgctxt "cpu clocks"
+msgid ""
+"%1 MHz now, from %2 to %3 MHz · Turbo: %4\n"
+"Per core: %5"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:313
+msgctxt "@label"
+msgid "Power management"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:314
+msgctxt "gov"
+msgid "Governor: %1 · Preference: %2 · Driver: %3 · Power: %4"
+msgstr ""
+
+#. All Temperature Sensors (uniform height cards)
+#: src/app/qml/DiagnosticsPage.qml:323
+msgctxt "@title"
+msgid "Temperature sensors"
+msgstr ""
+
+#. Physical Disks & Temperatures
+#: src/app/qml/DiagnosticsPage.qml:349
+msgctxt "@title"
+msgid "Drives"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:357
+msgctxt "@title:column"
+msgid "Drive"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:358
+msgctxt "col"
+msgid "Model"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:359
+msgctxt "@title:column"
+msgid "Connection"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:360
+msgctxt "@title:column"
+msgid "Type"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:362
+msgctxt "@title:column"
+msgid "Temperature"
+msgstr ""
+
+#. align with full-width cards
+#: src/app/qml/DiagnosticsPage.qml:386
+msgctxt "@title:group"
+msgid "Battery"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:392
+msgctxt "@label"
+msgid "Health"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:393
+msgctxt "bat"
+msgid "Holds %1% of the original charge (%2 of %3 Wh) · %4 charge cycles"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:401
+msgctxt "@label"
+msgid "Now"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:403
+msgctxt "battery"
+msgid "%1%, charging at %2 W"
+msgstr ""
+
+#: src/app/qml/DiagnosticsPage.qml:404
+msgctxt "battery level, state, power"
+msgid "%1%, %2 · %3 W"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:14
+msgctxt "@title"
+msgid "History and automation"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:65
+msgctxt "@action:button"
+msgid "Create Snapshot"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:71
+msgctxt "@action:button"
+msgid "Run Cleanup Now"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:90
+msgctxt "@title"
+msgid "Changes made by KTune"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:96
+msgctxt "@action:button"
+msgid "Undo All…"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:99
+msgctxt "@title:window"
+msgid "Undo all changes?"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:100
+msgctxt "why"
+msgid ""
+"Every setting, file and service goes back to how it was before KTune changed "
+"it."
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:101
+msgctxt "risk"
+msgid ""
+"Some services restart, and your password may be requested more than once."
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:113
+msgctxt "@info"
+msgid ""
+"For bigger problems, there is also %1 Snapper snapshot of the whole system."
+msgid_plural ""
+"For bigger problems, there are also %1 Snapper snapshots of the whole system."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/HistoryPage.qml:121
+msgctxt "history"
+msgid ""
+"No changes so far. Everything KTune changes in the system appears here, so "
+"you can undo it."
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:126
+msgctxt "@info:placeholder"
+msgid "Search changes…"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:128 src/app/qml/HistoryPage.qml:264
+msgctxt "filter, changes or activities"
+msgid "All"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:129
+msgctxt "filter"
+msgid "Active"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:130
+msgctxt "filter"
+msgid "Undone"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:161 src/app/qml/HistoryPage.qml:288
+msgctxt "date · details"
+msgid "%1 · %2"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:166
+msgctxt "badge"
+msgid "Undone"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:171
+msgctxt "@action:button"
+msgid "Undo…"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:176
+msgctxt "@title:window"
+msgid "Undo this change?"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:178
+msgctxt "risk"
+msgid "The previous setting is restored. Your password may be requested."
+msgstr ""
+
+#. align with full-width cards
+#: src/app/qml/HistoryPage.qml:198
+msgctxt "@title:group"
+msgid "Automatic weekly cleanup"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:203
+msgctxt "@option:check"
+msgid "Clean every Sunday at 10:00"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:204
+msgctxt "@info"
+msgid ""
+"Runs in the background, without a password, and shows a notification with "
+"the result."
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:213
+msgctxt "@label"
+msgid "Warn when the disk is this full (%)"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:227
+msgctxt "@option:check"
+msgid "Image and video thumbnails"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:232
+msgctxt "@option:check"
+msgid "Browser cache (logins and tabs are kept)"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:237
+msgctxt "@option:check"
+msgid "Plasma and graphics cache"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:242
+msgctxt "@option:check"
+msgid "Empty the Trash (its files are deleted permanently)"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:252
+msgctxt "@title"
+msgid "Recent activity"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:256
+msgctxt "@info"
+msgid "Cleanups and applied profiles will appear here."
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:262
+msgctxt "@info:placeholder"
+msgid "Search activity…"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:265
+msgctxt "filter"
+msgid "Cleanups"
+msgstr ""
+
+#: src/app/qml/HistoryPage.qml:266
+msgctxt "filter"
+msgid "Profiles"
+msgstr ""
+
+#: src/app/qml/Main.qml:18
+msgctxt "@title:window"
+msgid "%1 — KTune"
+msgstr ""
+
+#: src/app/qml/Main.qml:25 src/app/qml/OverviewPage.qml:12
+msgctxt "@title"
+msgid "Overview"
+msgstr ""
+
+#: src/app/qml/Main.qml:27
+msgctxt "@title"
+msgid "Storage"
+msgstr ""
+
+#: src/app/qml/Main.qml:28
+msgctxt "@title:tab"
+msgid "Cleanup"
+msgstr ""
+
+#: src/app/qml/Main.qml:29
+msgctxt "@title:tab"
+msgid "Disk usage"
+msgstr ""
+
+#: src/app/qml/Main.qml:30
+msgctxt "@title"
+msgid "Performance"
+msgstr ""
+
+#: src/app/qml/Main.qml:31
+msgctxt "@title:tab"
+msgid "Tuning"
+msgstr ""
+
+#: src/app/qml/Main.qml:32
+msgctxt "@title:tab"
+msgid "Processes"
+msgstr ""
+
+#: src/app/qml/Main.qml:33 src/app/qml/StartupPage.qml:12
+msgctxt "@title"
+msgid "Startup"
+msgstr ""
+
+#: src/app/qml/Main.qml:35
+msgctxt "@title"
+msgid "Diagnostics"
+msgstr ""
+
+#: src/app/qml/Main.qml:36
+msgctxt "@title:tab"
+msgid "System health"
+msgstr ""
+
+#: src/app/qml/Main.qml:37
+msgctxt "@title:tab"
+msgid "History and automation"
+msgstr ""
+
+#: src/app/qml/Main.qml:134
+msgctxt "mock"
+msgid "Simulation: the data is made up and nothing in your system is changed."
+msgstr ""
+
+#: src/app/qml/Main.qml:242
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:35
+msgctxt "check category"
+msgid "Storage"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:36
+msgctxt "check category"
+msgid "Performance"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:37
+msgctxt "check category"
+msgid "Startup"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:38
+msgctxt "check category"
+msgid "System"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:44
+msgctxt "@action:button"
+msgid "See Details"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:44
+msgctxt "@action:button"
+msgid "Fix"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:56
+msgctxt "@action:button"
+msgid "Quick Clean…"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:85
+msgctxt "@info"
+msgid "Checking your system…"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:86
+msgctxt "@info"
+msgid "Everything looks good"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:87
+msgctxt "@info"
+msgid "%1 thing to fix"
+msgid_plural "%1 things to fix"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/OverviewPage.qml:93
+msgctxt "@info"
+msgid "%1 · %2 · on for %3"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:109
+msgctxt "@label"
+msgid "system health"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:126
+msgctxt "kpi"
+msgid "Disk"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:127 src/app/qml/OverviewPage.qml:144
+#, javascript-format
+msgctxt "kpi"
+msgid "%1% used"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:129
+msgctxt "kpi"
+msgid "%1 free on %2 · %3 can be cleaned"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:137
+msgctxt "@info:tooltip"
+msgid "Open Storage"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:143
+msgctxt "kpi"
+msgid "Memory"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:145
+msgctxt "kpi"
+msgid "%1 available of %2"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:152
+msgctxt "@info:tooltip"
+msgid "See which processes use the most memory"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:158
+msgctxt "kpi"
+msgid "CPU"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:159
+msgctxt "kpi"
+msgid "%1 MHz"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:160
+msgctxt "kpi"
+msgid "Power profile: %1"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:167
+msgctxt "@info:tooltip"
+msgid "Open performance tuning"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:173
+msgctxt "kpi"
+msgid "Startup"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:175
+msgctxt "kpi"
+msgid "Duration of the last boot"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:175
+msgctxt "kpi"
+msgid "Boot time not available"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:180
+msgctxt "@info:tooltip"
+msgid "Open startup apps and services"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:189
+msgctxt "@title"
+msgid "What to fix"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:242
+msgctxt "@action:button"
+msgid "%1 item is fine"
+msgid_plural "%1 items are fine"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/OverviewPage.qml:274
+msgctxt "@title:window"
+msgid "Quick clean"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:276
+msgctxt "@info"
+msgid ""
+"There is nothing to clean without a password. Open Storage to see the other "
+"items."
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:278
+msgctxt "item of a list, with its size"
+msgid "• %1 (%2)"
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:277
+msgctxt "@info"
+msgid ""
+"These items are deleted permanently, without asking for a password:\n"
+"\n"
+"%1\n"
+"\n"
+"Logins and browser sessions are kept."
+msgstr ""
+
+#: src/app/qml/OverviewPage.qml:283
+msgctxt "@action:button"
+msgid "Clean"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:14
+msgctxt "@title"
+msgid "Performance Tuning"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:33
+msgctxt "scx mode"
+msgid "Gaming"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:34
+msgctxt "scx mode"
+msgid "Low latency"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:35
+msgctxt "scx mode"
+msgid "Power save"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:37
+msgctxt "scx mode"
+msgid "Automatic"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:48
+msgctxt "@title:window"
+msgid "Change the CPU scheduler?"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:49
+msgctxt "why"
+msgid "Goes back to the kernel default."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:49
+msgctxt "why"
+msgid "Changes to %1, in %2 mode."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:50
+msgctxt "risk"
+msgid ""
+"It affects the speed and power use of the whole system. You can undo this in "
+"Diagnostics → History and automation."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:58
+msgctxt "@title:window"
+msgid "Set swappiness to %1?"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:59
+msgctxt "why"
+msgid ""
+"Compresses idle memory earlier, leaving more room for the programs in use."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:60
+msgctxt "why"
+msgid "Sets how early the system moves idle memory to the swap."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:61
+msgctxt "risk"
+msgid ""
+"High values only help with zram. You can undo this in Diagnostics → History "
+"and automation."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:85
+msgctxt "boost"
+msgid "Profile \"%1\" active since %2. Your previous settings are saved."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:91
+msgctxt "@action:button"
+msgid "Restore Previous Settings"
+msgstr ""
+
+#. One-click profiles
+#: src/app/qml/PerformancePage.qml:99
+msgctxt "@title"
+msgid "Profiles"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:121
+msgctxt "boost"
+msgid "Active"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:133 src/app/qml/PerformancePage.qml:357
+msgctxt "tradeoff"
+msgid "Downside: %1"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:142
+msgctxt "@action:button"
+msgid "Reapply…"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:142
+msgctxt "@action:button"
+msgid "Apply…"
+msgstr ""
+
+#. align with full-width cards
+#: src/app/qml/PerformancePage.qml:160
+msgctxt "@title:group"
+msgid "CPU and Power"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:165
+msgctxt "@label:listbox"
+msgid "Power profile"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:176
+msgctxt "@label:listbox"
+msgid "CPU scheduler"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:178
+msgctxt "@info"
+msgid "Decides which program uses the processor. In use: %1."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:179
+msgctxt "@info"
+msgid "Decides which program uses the processor. In use: kernel default."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:182
+msgctxt "scx"
+msgid "Kernel default"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:183
+msgctxt "scx"
+msgid "scx_bpfland (general desktop use)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:184
+msgctxt "scx"
+msgid "scx_lavd (low latency, gaming)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:185
+msgctxt "scx"
+msgid "scx_cosmos (lightweight)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:186
+msgctxt "scx"
+msgid "scx_flash (fair deadlines)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:201
+msgctxt "@label:listbox"
+msgid "Scheduler mode"
+msgstr ""
+
+#. align with full-width cards
+#: src/app/qml/PerformancePage.qml:217
+msgctxt "@title:group"
+msgid "Memory"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:227
+msgctxt "ram"
+msgid "%1 available of %2"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:232
+msgctxt "@action:button"
+msgid "Heaviest Processes"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:246
+msgctxt "@label:listbox"
+msgid "Swappiness"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:247
+msgctxt "@info"
+msgid ""
+"How early idle memory goes to the swap. Now: %1. Use 150 with zram and 60 "
+"without it."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:249
+msgctxt "swap"
+msgid "60 (default)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:249
+msgctxt "swap"
+msgid "100"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:249
+msgctxt "swap"
+msgid "150 (best with zram)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:264
+msgctxt "@option:check"
+msgid "Freeze protection (earlyoom)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:265
+msgctxt "@info"
+msgid ""
+"When memory runs out, closes the program using the most memory before "
+"everything freezes. The desktop is protected."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:272
+msgctxt "@title:window"
+msgid "Turn on the freeze protection?"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:272
+msgctxt "@title:window"
+msgid "Turn off the freeze protection?"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:273
+msgctxt "why"
+msgid "Starts earlyoom now and at every boot, with the desktop protected."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:274
+msgctxt "why"
+msgid "Stops earlyoom and keeps it off at boot."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:275
+msgctxt "risk"
+msgid ""
+"When memory runs out, the program using the most memory is closed, and "
+"anything not saved in it is lost."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:276
+msgctxt "risk"
+msgid "If memory runs out, the whole computer can freeze."
+msgstr ""
+
+#. align with full-width cards
+#: src/app/qml/PerformancePage.qml:287
+msgctxt "@title:group"
+msgid "In the background"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:293
+msgctxt "@action:button"
+msgid "File search already skips build folders"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:294
+msgctxt "@action:button"
+msgid "Skip build folders in the file search"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:295
+msgctxt "@info"
+msgid ""
+"Leaves node_modules, build, target and .gradle out of the index, which now "
+"takes up %1."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:303
+msgctxt "@option:check"
+msgid "Play browser videos on the GPU (VA-API)"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:304
+msgctxt "@info"
+msgid ""
+"Saves power and keeps the computer cool. Applies to Firefox and Chromium. "
+"Driver: %1"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:313
+msgctxt "@option:check"
+msgid "Turn off Wi-Fi power saving"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:314
+msgctxt "@info"
+msgid ""
+"Avoids lag and packet loss on some Wi-Fi cards. Uses a little more battery."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:321
+msgctxt "@title:window"
+msgid "Turn off Wi-Fi power saving?"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:321
+msgctxt "@title:window"
+msgid "Turn on Wi-Fi power saving?"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:322
+msgctxt "why"
+msgid "Keeps the Wi-Fi card always at full power."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:323
+msgctxt "why"
+msgid "Goes back to the system default."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:324
+msgctxt "risk"
+msgid "The connection may drop for a moment."
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:336
+msgctxt "@title:window"
+msgid "Apply the %1 profile?"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:343
+msgctxt "@action:button"
+msgid "Apply"
+msgstr ""
+
+#: src/app/qml/PerformancePage.qml:360
+msgctxt "preview"
+msgid "Your current settings are saved first. What will run:"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:13
+msgctxt "@title"
+msgid "Processes"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:40
+msgctxt "refresh interval"
+msgid "Every second"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:41
+msgctxt "refresh interval"
+msgid "Every 2 seconds"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:42
+msgctxt "refresh interval"
+msgid "Every 5 seconds"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:61
+msgctxt "@action:button"
+msgid "Resume"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:61
+msgctxt "@action:button"
+msgid "Pause"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:62
+msgctxt "@info:tooltip"
+msgid "Update the list by itself again"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:63
+msgctxt "@info:tooltip"
+msgid "Stop updating the list, to look at it calmly"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:68
+msgctxt "@action:button"
+msgid "Update interval"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:69
+msgctxt "@info:tooltip"
+msgid "How often the list is updated"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:112
+msgctxt "@label live total"
+msgid "Processor: %1"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:121
+msgctxt "@label live total"
+msgid "Memory: %1"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:129
+msgctxt "@label live total"
+msgid "%1 process"
+msgid_plural "%1 processes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/ProcessesPage.qml:143
+msgctxt "@info live status"
+msgid "Live"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:144
+msgctxt "@info live status"
+msgid "Paused"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:145
+msgctxt "@info live status"
+msgid "Holding still while you look"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:146
+msgctxt "@info live status"
+msgid "Not updating"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:155
+msgctxt "@info:placeholder"
+msgid "Search by name, command or PID…"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:158
+msgctxt "filter"
+msgid "Using the CPU"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:159
+msgctxt "filter"
+msgid "Can be ended"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:160
+msgctxt "filter"
+msgid "Protected"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:163 src/app/qml/StartupPage.qml:151
+msgctxt "sort"
+msgid "Most memory"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:164
+msgctxt "sort"
+msgid "Most CPU"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:165
+msgctxt "sort"
+msgid "Most disk use now"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:166
+msgctxt "sort"
+msgid "Most disk use in total"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:178
+msgctxt "@info"
+msgid "The list is paused. Click Resume to see the processes."
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:178
+msgctxt "@info"
+msgid "Listing processes…"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:191
+msgctxt "@title:column"
+msgid "Process"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:192
+msgctxt "@title:column"
+msgid "Memory"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:195
+msgctxt "@title:column"
+msgid "CPU"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:198
+msgctxt "@info:tooltip"
+msgid "Share of the whole processor (%1 core), measured since the last update."
+msgid_plural ""
+"Share of the whole processor (%1 cores), measured since the last update."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/ProcessesPage.qml:202
+msgctxt "@title:column disk read and write per second"
+msgid "Disk/s"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:223
+msgctxt "process id · command line"
+msgid "PID %1 · %2"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:242
+msgctxt "@info:tooltip"
+msgid "Read and written since it started: %1"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:254
+msgctxt "@action:button"
+msgid "End…"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:266
+msgctxt "@info:tooltip"
+msgid "The desktop needs this process, so it cannot be ended here."
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:289
+msgctxt "@title:window"
+msgid "End %1?"
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:290
+msgctxt "@info"
+msgid ""
+"Anything not saved in this program may be lost. If the process belongs to "
+"the system, your password will be requested."
+msgstr ""
+
+#: src/app/qml/ProcessesPage.qml:295
+msgctxt "@action:button"
+msgid "End Process"
+msgstr ""
+
+#: src/app/qml/Sidebar.qml:27
+#, javascript-format
+msgctxt "sidebar badge, memory in use"
+msgid "RAM %1%"
+msgstr ""
+
+#: src/app/qml/Sidebar.qml:29
+msgctxt "sidebar badge"
+msgid "%1 change"
+msgid_plural "%1 changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/qml/Sidebar.qml:60
+msgctxt "sidebar subtitle"
+msgid "Simulation mode"
+msgstr ""
+
+#: src/app/qml/Sidebar.qml:60
+msgctxt "sidebar subtitle"
+msgid "Storage & Performance"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:61
+msgctxt "@title"
+msgid "The last boot took %1"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:62
+msgctxt "@title"
+msgid "Boot time"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:68
+msgctxt "boot"
+msgid "The system did not report how long the boot took."
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:72
+msgctxt "boot"
+msgid "What took the longest:"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:108
+msgctxt "@option:check"
+msgid "Don't wait for the network during boot"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:111
+msgctxt "@info"
+msgid ""
+"Waiting can add several seconds to the boot. The Wi-Fi still connects "
+"normally."
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:124
+msgctxt "@title:window"
+msgid "Don't wait for the network?"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:124
+msgctxt "@title:window"
+msgid "Wait for the network at boot?"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:125
+msgctxt "why"
+msgid ""
+"The computer will finish starting without waiting for the Wi-Fi to connect."
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:126
+msgctxt "why"
+msgid "The computer will wait for the network before it finishes starting."
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:127
+msgctxt "risk"
+msgid ""
+"Network folders mounted at boot may not be ready. You can undo this in "
+"Diagnostics → History and automation."
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:138
+msgctxt "@title"
+msgid "Apps and services that start automatically"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:143
+msgctxt "@info:placeholder"
+msgid "Search by name, description or file…"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:146
+msgctxt "filter"
+msgid "Login apps"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:147
+msgctxt "filter"
+msgid "System services"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:148
+msgctxt "filter"
+msgid "User services"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:152
+msgctxt "sort"
+msgid "Slowest at boot"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:161
+msgctxt "state filter"
+msgid "Any state"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:161
+msgctxt "state filter"
+msgid "Turned on"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:161
+msgctxt "state filter"
+msgid "Turned off"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:161
+msgctxt "state filter"
+msgid "Running now"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:162
+msgctxt "@label:listbox"
+msgid "State"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:190
+msgctxt "description · file name"
+msgid "%1 · %2"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:198
+msgctxt "badge, time added to the boot"
+msgid "%1 at boot"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:203
+msgctxt "badge, with memory in use"
+msgid "Running · %1"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:203
+msgctxt "badge"
+msgid "Running"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:212
+msgctxt "@info:tooltip"
+msgid "Start this app when you log in"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:213
+msgctxt "@info:tooltip"
+msgid "Start this service now and at every boot"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:224
+msgctxt "@title:window"
+msgid "Turn on %1?"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:225
+msgctxt "@title:window"
+msgid "Turn off %1?"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:228
+msgctxt "risk"
+msgid ""
+"Your bank's website may stop working in the browser. You can undo this in "
+"Diagnostics → History and automation."
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:229
+msgctxt "risk"
+msgid ""
+"This takes effect now and at every boot. You can undo it in Diagnostics → "
+"History and automation."
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:246
+msgctxt "@info"
+msgid "Loading…"
+msgstr ""
+
+#: src/app/qml/StartupPage.qml:246
+msgctxt "@info"
+msgid "Nothing starts automatically"
+msgstr ""

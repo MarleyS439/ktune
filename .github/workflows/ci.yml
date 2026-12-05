@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-test:
+    name: Compilar e testar (Arch Linux)
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Instalar dependências
+        run: |
+          pacman -Syu --noconfirm --needed \
+            base-devel git cmake extra-cmake-modules ninja gettext appstream desktop-file-utils \
+            qt6-base qt6-declarative kirigami kirigami-addons qqc2-desktop-style \
+            kcoreaddons kconfig ki18n knotifications kdbusaddons kcolorscheme kcrash kiconthemes \
+            breeze-icons polkit
+
+      - uses: actions/checkout@v4
+
+      - name: Configurar
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+
+      - name: Compilar
+        run: cmake --build build
+
+      - name: Testar
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: ctest --test-dir build --output-on-failure
+
+      - name: Validar metadados e traduções
+        run: |
+          appstreamcli validate --no-net data/io.github.marleys439.ktune.metainfo.xml
+          desktop-file-validate data/io.github.marleys439.ktune.desktop
+          for po in po/*/ktune.po; do
+            echo "$po"
+            msgfmt -c --statistics -o /dev/null "$po"
+          done
+
+      - name: Conferir a licença dos arquivos
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          if git grep -n 'SPDX-License-Identifier' | grep -v 'LicenseRef-KTune-Proprietary'; then
+            echo "::error::Há arquivos com outra licença declarada."
+            exit 1
+          fi

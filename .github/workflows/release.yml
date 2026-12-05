@@ -1,0 +1,96 @@
+name: Release
+
+# Publica o pacote compilado ao enviar uma tag vX.Y.Z.
+# Para refazer os arquivos de uma tag que já existe, rode manualmente
+# (Actions → Release → Run workflow) informando a tag.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag da versão (ex.: v1.2.0)'
+        required: true
+
+permissions:
+  contents: write
+
+env:
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
+
+jobs:
+  package:
+    name: Pacote Arch Linux (x86_64)
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Instalar dependências
+        run: |
+          pacman -Syu --noconfirm --needed \
+            base-devel git cmake extra-cmake-modules ninja gettext \
+            qt6-base qt6-declarative kirigami kirigami-addons qqc2-desktop-style \
+            kcoreaddons kconfig ki18n knotifications kdbusaddons kcolorscheme kcrash kiconthemes \
+            breeze-icons polkit
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+          fetch-depth: 0
+
+      - name: Conferir que a versão bate com a tag
+        run: |
+          ver="${TAG#v}"
+          grep -q "project(ktune VERSION $ver " CMakeLists.txt || { echo "::error::CMakeLists.txt não está na versão $ver"; exit 1; }
+          grep -qx "pkgver=$ver" packaging/PKGBUILD || { echo "::error::PKGBUILD não está na versão $ver"; exit 1; }
+          grep -q "<release version=\"$ver\"" data/io.github.marleys439.ktune.metainfo.xml || { echo "::error::metainfo sem a release $ver"; exit 1; }
+
+      - name: Gerar o pacote
+        run: |
+          ver="${TAG#v}"
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          useradd -m builder
+          work=/tmp/pkg
+          mkdir -p "$work"
+          # Compila exatamente o conteúdo da tag, com o PKGBUILD do repositório.
+          git archive --format=tar.gz --prefix="ktune-$ver/" -o "$work/ktune-$ver.tar.gz" "$TAG"
+          cp packaging/PKGBUILD "$work/"
+          sed -i "s|^source=.*|source=(\"ktune-$ver.tar.gz\")|" "$work/PKGBUILD"
+          chown -R builder "$work"
+          su builder -c "cd $work && makepkg --noconfirm"
+          mkdir -p dist
+          cp "$work"/ktune-*.pkg.tar.zst dist/
+          cd dist && sha256sum -- * > SHA256SUMS && cat SHA256SUMS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ktune-release
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    name: Publicar na release
+    needs: package
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: ktune-release
+          path: dist
+
+      - name: Criar ou atualizar a release
+        run: |
+          notes=".github/release-notes/$TAG.md"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber
+          elif [ -f "$notes" ]; then
+            gh release create "$TAG" dist/* --verify-tag --title "KTune ${TAG#v}" --notes-file "$notes"
+          else
+            gh release create "$TAG" dist/* --verify-tag --title "KTune ${TAG#v}" --generate-notes
+          fi

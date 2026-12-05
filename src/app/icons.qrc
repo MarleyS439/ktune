@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="io.github.marleys439.ktune.svg">../../data/io.github.marleys439.ktune.svg</file>
+        <file alias="io.github.marleys439.ktune-symbolic.svg">../../data/io.github.marleys439.ktune-symbolic.svg</file>
+    </qresource>
+</RCC>

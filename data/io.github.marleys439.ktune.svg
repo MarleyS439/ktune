@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+ <defs>
+  <!-- KDE Breeze light aluminum / Plasma base card -->
+  <linearGradient id="breezeSurface" x1="4" y1="6" x2="44" y2="42" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#eff0f1"/>
+   <stop offset="1" stop-color="#d5d8dc"/>
+  </linearGradient>
+  <linearGradient id="breezeHeader" x1="4" y1="6" x2="44" y2="16" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#31363b"/>
+   <stop offset="1" stop-color="#232629"/>
+  </linearGradient>
+  <linearGradient id="plasmaBlue" x1="12" y1="14" x2="36" y2="40" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#3daee9"/>
+   <stop offset="1" stop-color="#1d99f3"/>
+  </linearGradient>
+  <linearGradient id="breezeCast" x1="16" y1="18" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#232629" stop-opacity="0.28"/>
+   <stop offset="1" stop-color="#232629" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+
+ <!-- Breeze 48x48 window/control panel base -->
+ <rect x="4" y="6" width="40" height="36" rx="3" ry="3" fill="url(#breezeSurface)"/>
+
+ <!-- Plasma dark top bar strip -->
+ <g>
+  <path d="M 4 14 V 9 A 3 3 0 0 1 7 6 H 41 A 3 3 0 0 1 44 9 V 14 Z" fill="url(#breezeHeader)"/>
+  <circle cx="9.5" cy="10" r="1.4" fill="#eff0f1" opacity="0.8"/>
+  <circle cx="14" cy="10" r="1.4" fill="#3daee9"/>
+  <rect x="33" y="9" width="7" height="2" rx="1" fill="#27ae60"/>
+
+  <!-- Diagonal 45-deg Breeze shadow -->
+  <path d="M 14 22 L 32 42 H 41 A 3 3 0 0 0 44 39 V 26 L 34 16 Z" fill="url(#breezeCast)"/>
+ </g>
+
+ <!-- Top specular bevel + bottom Breeze edge -->
+ <rect x="4" y="6" width="40" height="1" rx="0.5" fill="#ffffff" opacity="0.25"/>
+ <rect x="4" y="41" width="40" height="1" rx="0.5" fill="#232629" opacity="0.25"/>
+
+ <!-- Equalizer / System Tuning sliders (Plasma KDE signature look) -->
+ <!-- Track 1 (Active cyan) -->
+ <rect x="11" y="20" width="26" height="3" rx="1.5" fill="#bdc3c7"/>
+ <rect x="11" y="20" width="17" height="3" rx="1.5" fill="url(#plasmaBlue)"/>
+ <circle cx="28" cy="21.5" r="3.4" fill="#31363b"/>
+ <circle cx="28" cy="21.5" r="1.8" fill="#3daee9"/>
+
+ <!-- Track 2 (Active green optimization) -->
+ <rect x="11" y="28" width="26" height="3" rx="1.5" fill="#bdc3c7"/>
+ <rect x="11" y="28" width="11" height="3" rx="1.5" fill="#27ae60"/>
+ <circle cx="22" cy="29.5" r="3.4" fill="#31363b"/>
+ <circle cx="22" cy="29.5" r="1.8" fill="#2ecc71"/>
+
+ <!-- Track 3 (Subtle warm tuning bar) -->
+ <rect x="11" y="36" width="26" height="3" rx="1.5" fill="#bdc3c7"/>
+ <rect x="11" y="36" width="21" height="3" rx="1.5" fill="url(#plasmaBlue)"/>
+ <circle cx="32" cy="37.5" r="3.4" fill="#31363b"/>
+ <circle cx="32" cy="37.5" r="1.8" fill="#fcfcfc"/>
+</svg>
