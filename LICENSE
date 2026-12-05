@@ -46,6 +46,10 @@ software.
    LGPL). This license does not change the rights those licenses grant for
    those components.
 
+   In particular, nothing in this license restricts replacing or modifying
+   the LGPL libraries mentioned above, or the reverse engineering needed to debug such
+   modifications, as the LGPL allows. See THIRD-PARTY-NOTICES.md.
+
 5. NO WARRANTY
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -117,6 +121,10 @@ código aberto.
    KDE Frameworks, que continuam regidas por suas próprias licenças (em geral
    LGPL). Esta licença não altera os direitos que essas licenças concedem
    sobre aqueles componentes.
+
+   Em especial, nada nesta licença impede substituir ou modificar as
+   bibliotecas LGPL citadas acima, nem a engenharia reversa necessária para depurar essas
+   modificações, como a LGPL permite. Veja THIRD-PARTY-NOTICES.md.
 
 5. SEM GARANTIA
    O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIAS DE

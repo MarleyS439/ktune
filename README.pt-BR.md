@@ -111,4 +111,6 @@ Copyright © 2026 MarleyS439. Todos os direitos reservados.
 
 O KTune é **software proprietário**. Qualquer pessoa ou empresa pode baixar as releases oficiais, instalar e usar de graça, em quantos computadores quiser. **Não** é permitido redistribuir (inclusive em AUR, Flathub ou lojas), vender, modificar, criar versões derivadas ou reaproveitar o código em outros projetos sem autorização por escrito. O código-fonte está público apenas para consulta e verificação de segurança. Os termos completos estão em [LICENSE](LICENSE); para pedir outras autorizações, abra uma issue.
 
-As bibliotecas de terceiros usadas pelo KTune (Qt, KDE Frameworks) continuam sob as próprias licenças.
+As versões 1.1.0 e 1.2.0 foram publicadas primeiro sob a GNU GPL, versão 3, até 5 de dezembro de 2026, e as cópias dessas versões obtidas sob ela continuam sob a GPL. A partir da próxima versão, o KTune é software proprietário.
+
+As bibliotecas de terceiros usadas pelo KTune (Qt, KDE Frameworks) continuam sob as próprias licenças. Veja [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
