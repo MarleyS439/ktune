@@ -128,8 +128,8 @@ StatefulApp.StatefulWindow {
 
             Kirigami.InlineMessage {
                 Layout.fillWidth: true
-                Layout.margins: Tune.mockMode ? Kirigami.Units.smallSpacing : 0
-                visible: Tune.mockMode
+                Layout.margins: Tune.showMockNotice ? Kirigami.Units.smallSpacing : 0
+                visible: Tune.showMockNotice
                 type: Kirigami.MessageType.Information
                 text: i18nc("mock", "Simulation: the data is made up and nothing in your system is changed.")
             }

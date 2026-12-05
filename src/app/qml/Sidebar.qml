@@ -57,10 +57,10 @@ Rectangle {
                     color: Kirigami.Theme.textColor
                 }
                 QQC2.Label {
-                    text: Tune.mockMode ? i18nc("sidebar subtitle", "Simulation mode") : i18nc("sidebar subtitle", "Storage & Performance")
+                    text: Tune.showMockNotice ? i18nc("sidebar subtitle", "Simulation mode") : i18nc("sidebar subtitle", "Storage & Performance")
                     font.pointSize: Kirigami.Theme.smallFont.pointSize
-                    color: Tune.mockMode ? Kirigami.Theme.neutralTextColor : Kirigami.Theme.textColor
-                    opacity: Tune.mockMode ? 1.0 : 0.74
+                    color: Tune.showMockNotice ? Kirigami.Theme.neutralTextColor : Kirigami.Theme.textColor
+                    opacity: Tune.showMockNotice ? 1.0 : 0.74
                 }
             }
         }

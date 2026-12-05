@@ -17,6 +17,8 @@
 #include <QLabel>
 #include <QLineEdit>
 #include <QQmlApplicationEngine>
+#include <QTimer>
+#include <QQuickWindow>
 #include <QQmlContext>
 #include <QQuickStyle>
 #include <QVBoxLayout>
@@ -115,7 +117,11 @@ int main(int argc, char *argv[])
         QQuickStyle::setStyle(QStringLiteral("org.kde.desktop"));
     }
 
-    KDBusService service(KDBusService::Unique);
+    // Screenshots for the documentation (see docs/README.md):
+    // KTUNE_SCREENSHOT=out.png, optional KTUNE_SCREENSHOT_SECTION=storage/cleanup,
+    // KTUNE_SCREENSHOT_SIZE=1152x720 and KTUNE_SCREENSHOT_DELAY=ms.
+    const QString screenshotPath = qEnvironmentVariable("KTUNE_SCREENSHOT");
+    KDBusService service(screenshotPath.isEmpty() ? KDBusService::Unique : KDBusService::Multiple);
 
     TuneController controller(true, parser.isSet(mockOpt));
     QQmlApplicationEngine engine;
@@ -134,6 +140,20 @@ int main(int argc, char *argv[])
     engine.loadFromModule("app.ktune", "Main");
     if (engine.rootObjects().isEmpty()) {
         return 1;
+    }
+
+    if (auto *window = qobject_cast<QQuickWindow *>(engine.rootObjects().first()); window && !screenshotPath.isEmpty()) {
+        const QStringList size = qEnvironmentVariable("KTUNE_SCREENSHOT_SIZE", QStringLiteral("1152x720")).split(QLatin1Char('x'));
+        window->resize(size.value(0).toInt(), size.value(1).toInt());
+        const QString section = qEnvironmentVariable("KTUNE_SCREENSHOT_SECTION");
+        if (!section.isEmpty()) {
+            QMetaObject::invokeMethod(window, "openSection", Q_ARG(QVariant, section));
+        }
+        const int delay = qEnvironmentVariableIntValue("KTUNE_SCREENSHOT_DELAY");
+        QTimer::singleShot(delay > 0 ? delay : 2500, window, [window, screenshotPath] {
+            window->grabWindow().save(screenshotPath);
+            QCoreApplication::quit();
+        });
     }
 
     return app.exec();

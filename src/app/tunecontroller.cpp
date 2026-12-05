@@ -156,6 +156,40 @@ QVariantList consumersToVariant(const QList<DiskConsumer> &list, const PathGuard
     return out;
 }
 
+QVariantList duplicatesToVariant(const QList<DuplicateGroup> &groups, const PathGuard &guard)
+{
+    QVariantList out;
+    for (const DuplicateGroup &g : groups) {
+        QVariantList files;
+        for (int i = 0; i < g.files.size(); ++i) {
+            const QString &f = g.files.at(i);
+            const QFileInfo fi(f);
+            const PathVerdict v = guard.classify(f);
+            files.append(QVariantMap{
+                {QStringLiteral("path"), f},
+                {QStringLiteral("dir"), fi.absolutePath()},
+                {QStringLiteral("name"), fi.fileName()},
+                {QStringLiteral("modifiedText"), QLocale().toString(fi.lastModified(), QLocale::ShortFormat)},
+                {QStringLiteral("risk"), int(v.risk)},
+                {QStringLiteral("reason"), v.reason},
+                {QStringLiteral("suggestedKeeper"), i == 0},
+            });
+        }
+        out.append(QVariantMap{
+            {QStringLiteral("hash"), g.hashHex},
+            {QStringLiteral("fileSize"), g.fileSize},
+            {QStringLiteral("sizeText"), fmtSize(g.fileSize)},
+            {QStringLiteral("reclaimBytes"), g.reclaimableBytes},
+            {QStringLiteral("reclaimText"), fmtSize(g.reclaimableBytes)},
+            {QStringLiteral("name"), QFileInfo(g.files.value(0)).fileName()},
+            {QStringLiteral("paths"), g.files},
+            {QStringLiteral("files"), files},
+            {QStringLiteral("keeperPath"), g.files.value(0)},
+        });
+    }
+    return out;
+}
+
 QVariantList startupToVariant(const QList<StartupItem> &startups)
 {
     QVariantList startupVars;
@@ -1121,6 +1155,16 @@ void TuneController::scanAnalyzer(const QString &customRoot)
     if (m_busy) {
         return;
     }
+    if (m_mockMode) {
+        // Sample data only: the simulation never looks at the real home folder.
+        const PathGuard guard(MockData::home(), false);
+        m_topConsumers = consumersToVariant(MockData::topConsumers(), guard);
+        m_oldDownloads = consumersToVariant(MockData::oldDownloads(), guard);
+        m_devArtifacts = consumersToVariant(MockData::devArtifacts(), guard);
+        m_analyzerScanned = true;
+        Q_EMIT analyzerChanged();
+        return;
+    }
     m_cancel.store(false);
     const QString root = customRoot.isEmpty() ? QDir::homePath() : customRoot;
     setBusy(true, i18nc("status", "Looking for large files, old builds and old downloads…"), true);
@@ -1170,6 +1214,12 @@ void TuneController::scanDuplicates(const QString &customRoot, qint64 minBytes, 
     if (m_busy) {
         return;
     }
+    if (m_mockMode) {
+        m_duplicateGroups = duplicatesToVariant(MockData::duplicateGroups(), PathGuard(MockData::home(), false));
+        m_duplicatesScanned = true;
+        Q_EMIT duplicatesChanged();
+        return;
+    }
     m_cancel.store(false);
     const QString root = customRoot.isEmpty() ? QDir::homePath() : customRoot;
     setBusy(true, i18nc("status", "Comparing files to find duplicates…"), true);
@@ -1188,37 +1238,7 @@ void TuneController::scanDuplicates(const QString &customRoot, qint64 minBytes, 
         opt.maxGroups = 200;
         opt.includeHidden = includeHidden;
         const QList<DuplicateGroup> groups = DiskScanner::scanDuplicates(root, opt, &m_cancel);
-        const PathGuard guard;
-        QVariantList out;
-        for (const DuplicateGroup &g : groups) {
-            QVariantList files;
-            for (int i = 0; i < g.files.size(); ++i) {
-                const QString &f = g.files.at(i);
-                const QFileInfo fi(f);
-                const PathVerdict v = guard.classify(f);
-                files.append(QVariantMap{
-                    {QStringLiteral("path"), f},
-                    {QStringLiteral("dir"), fi.absolutePath()},
-                    {QStringLiteral("name"), fi.fileName()},
-                    {QStringLiteral("modifiedText"), QLocale().toString(fi.lastModified(), QLocale::ShortFormat)},
-                    {QStringLiteral("risk"), int(v.risk)},
-                    {QStringLiteral("reason"), v.reason},
-                    {QStringLiteral("suggestedKeeper"), i == 0},
-                });
-            }
-            out.append(QVariantMap{
-                {QStringLiteral("hash"), g.hashHex},
-                {QStringLiteral("fileSize"), g.fileSize},
-                {QStringLiteral("sizeText"), fmtSize(g.fileSize)},
-                {QStringLiteral("reclaimBytes"), g.reclaimableBytes},
-                {QStringLiteral("reclaimText"), fmtSize(g.reclaimableBytes)},
-                {QStringLiteral("name"), QFileInfo(g.files.value(0)).fileName()},
-                {QStringLiteral("paths"), g.files},
-                {QStringLiteral("files"), files},
-                {QStringLiteral("keeperPath"), g.files.value(0)},
-            });
-        }
-        return out;
+        return duplicatesToVariant(groups, PathGuard());
     }));
 }
 

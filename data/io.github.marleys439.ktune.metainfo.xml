@@ -12,7 +12,27 @@
     <p>It cleans caches and stale build folders, finds large files and exact duplicates, tunes power, CPU scheduler, memory and background load, speeds up startup, and diagnoses heat, drive and service problems. Every system change is recorded and can be reverted.</p>
   </description>
   <launchable type="desktop-id">io.github.marleys439.ktune.desktop</launchable>
-  <url type="homepage">https://github.com/MarleyS439/ktune</url>
+  <url type="homepage">https://marleys439.github.io/ktune/</url>
+  <url type="bugtracker">https://github.com/MarleyS439/ktune/issues</url>
+  <url type="vcs-browser">https://github.com/MarleyS439/ktune</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Overview: health score, vital signs and what to fix</caption>
+      <image>https://marleys439.github.io/ktune/screenshots/overview.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Cleanup sorted by safety, with Simulate and Trash</caption>
+      <image>https://marleys439.github.io/ktune/screenshots/cleanup.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Disk usage with protected items</caption>
+      <image>https://marleys439.github.io/ktune/screenshots/disk-usage.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Live process list</caption>
+      <image>https://marleys439.github.io/ktune/screenshots/processes.png</image>
+    </screenshot>
+  </screenshots>
   <developer id="io.github.marleys439">
     <name>MarleyS439</name>
   </developer>

@@ -1,5 +1,80 @@
+KTune — End User License (proprietary software)
+Copyright © 2026 MarleyS439. All rights reserved.
+
+A Portuguese translation follows below. If the two versions differ, this
+English version prevails.
+
+KTune, including the source code, binaries, translations, icons, texts and
+documentation in this repository (the "Software"), is the property of
+MarleyS439 (the "Author"). The Software is licensed, not sold. The source code
+is published for reference only; this does not make it free or open-source
+software.
+
+1. PERMITTED
+   Free of charge, any person or company may:
+   a) download the Software from the official releases at
+      https://github.com/MarleyS439/ktune/releases;
+   b) install and use the Software, for personal or professional purposes, on
+      any number of computers;
+   c) build the official, unmodified source code for their own use only, as
+      packaging/PKGBUILD does;
+   d) read the source code to understand how it works or to review its
+      security.
+
+2. NOT PERMITTED
+   Without the Author's prior written permission, you may not:
+   a) redistribute, publish, mirror or host the Software or any part of it, in
+      source or binary form, including in package repositories (AUR, Flathub,
+      stores, download sites and the like);
+   b) sell, rent, sublicense or charge in any way for the Software;
+   c) modify the Software, create derivative works or distribute altered
+      versions;
+   d) copy or reuse the source code, or parts of it, in other projects;
+   e) remove or alter copyright, license or trademark notices.
+   Linking to the official project or release pages is allowed.
+
+3. CONTRIBUTIONS
+   By submitting a contribution (pull request, patch, translation or code
+   suggestion), you state that you have the right to submit it and grant the
+   Author a perpetual, worldwide, royalty-free and irrevocable license to use,
+   modify, sublicense and distribute it under any terms, including this
+   license.
+
+4. THIRD-PARTY COMPONENTS
+   The Software uses third-party libraries installed on the system, such as Qt
+   and KDE Frameworks, which remain governed by their own licenses (mostly
+   LGPL). This license does not change the rights those licenses grant for
+   those components.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. The Software changes
+   system settings and removes files; use it at your own risk and keep backups.
+
+6. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR
+   ANY DIRECT, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF
+   DATA, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+7. TERMINATION
+   This license ends automatically if any of its terms is breached. You must
+   then stop using the Software and delete all copies in your possession.
+
+8. GENERAL
+   This license is governed by the laws of the Federative Republic of Brazil.
+   The Author may publish new versions of this license; each release of the
+   Software is governed by the license that comes with it. To request
+   permissions not covered here, open an issue at
+   https://github.com/MarleyS439/ktune/issues.
+
+--------------------------------------------------------------------------------
+
 KTune — Licença de Uso (software proprietário)
 Copyright © 2026 MarleyS439. Todos os direitos reservados.
+
+Esta é uma tradução da licença acima, em inglês. Se as duas versões forem
+diferentes, prevalece a versão em inglês.
 
 O KTune, incluindo o código-fonte, os binários, as traduções, os ícones, os
 textos e a documentação deste repositório (o "Software"), é propriedade de
@@ -65,75 +140,3 @@ código aberto.
    pode publicar novas versões desta licença; cada release do Software é regida
    pela licença que a acompanha. Para pedir autorizações não previstas aqui,
    abra uma issue em https://github.com/MarleyS439/ktune/issues.
-
---------------------------------------------------------------------------------
-
-KTune — End User License (proprietary software)
-Copyright © 2026 MarleyS439. All rights reserved.
-
-This English text is a translation for convenience. If the two versions
-differ, the Portuguese version above prevails.
-
-KTune, including the source code, binaries, translations, icons, texts and
-documentation in this repository (the "Software"), is the property of
-MarleyS439 (the "Author"). The Software is licensed, not sold. The source code
-is published for reference only; this does not make it free or open-source
-software.
-
-1. PERMITTED
-   Free of charge, any person or company may:
-   a) download the Software from the official releases at
-      https://github.com/MarleyS439/ktune/releases;
-   b) install and use the Software, for personal or professional purposes, on
-      any number of computers;
-   c) build the official, unmodified source code for their own use only, as
-      packaging/PKGBUILD does;
-   d) read the source code to understand how it works or to review its
-      security.
-
-2. NOT PERMITTED
-   Without the Author's prior written permission, you may not:
-   a) redistribute, publish, mirror or host the Software or any part of it, in
-      source or binary form, including in package repositories (AUR, Flathub,
-      stores, download sites and the like);
-   b) sell, rent, sublicense or charge in any way for the Software;
-   c) modify the Software, create derivative works or distribute altered
-      versions;
-   d) copy or reuse the source code, or parts of it, in other projects;
-   e) remove or alter copyright, license or trademark notices.
-   Linking to the official project or release pages is allowed.
-
-3. CONTRIBUTIONS
-   By submitting a contribution (pull request, patch, translation or code
-   suggestion), you state that you have the right to submit it and grant the
-   Author a perpetual, worldwide, royalty-free and irrevocable license to use,
-   modify, sublicense and distribute it under any terms, including this
-   license.
-
-4. THIRD-PARTY COMPONENTS
-   The Software uses third-party libraries installed on the system, such as Qt
-   and KDE Frameworks, which remain governed by their own licenses (mostly
-   LGPL). This license does not change the rights those licenses grant for
-   those components.
-
-5. NO WARRANTY
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. The Software changes
-   system settings and removes files; use it at your own risk and keep backups.
-
-6. LIMITATION OF LIABILITY
-   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR
-   ANY DIRECT, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF
-   DATA, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
-
-7. TERMINATION
-   This license ends automatically if any of its terms is breached. You must
-   then stop using the Software and delete all copies in your possession.
-
-8. GENERAL
-   This license is governed by the laws of the Federative Republic of Brazil.
-   The Author may publish new versions of this license; each release of the
-   Software is governed by the license that comes with it. To request
-   permissions not covered here, open an issue at
-   https://github.com/MarleyS439/ktune/issues.

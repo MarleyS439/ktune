@@ -28,6 +28,8 @@ class TuneController : public QObject
     Q_OBJECT
     Q_PROPERTY(bool busy READ busy NOTIFY busyChanged)
     Q_PROPERTY(bool mockMode READ mockMode CONSTANT)
+    // The "sample data" notices are hidden while capturing documentation screenshots.
+    Q_PROPERTY(bool showMockNotice READ showMockNotice CONSTANT)
     Q_PROPERTY(QString busyMessage READ busyMessage NOTIFY busyChanged)
     // Only scans can be cancelled; system changes always run to the end.
     Q_PROPERTY(bool busyCancellable READ busyCancellable NOTIFY busyChanged)
@@ -93,6 +95,7 @@ public:
 
     bool busy() const { return m_busy; }
     bool mockMode() const { return m_mockMode; }
+    bool showMockNotice() const { return m_mockMode && qEnvironmentVariableIsEmpty("KTUNE_SCREENSHOT"); }
     QString busyMessage() const { return m_busyMessage; }
     bool busyCancellable() const { return m_busyCancellable; }
 
