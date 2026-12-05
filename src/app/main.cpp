@@ -27,7 +27,7 @@
 #include <qqml.h>
 
 #ifndef KTUNE_VERSION
-#define KTUNE_VERSION "1.0.0"
+#define KTUNE_VERSION "1.2.1"
 #endif
 
 int main(int argc, char *argv[])

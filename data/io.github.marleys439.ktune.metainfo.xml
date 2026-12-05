@@ -41,6 +41,11 @@
     <binary>ktune</binary>
   </provides>
   <releases>
+    <release version="1.2.1" date="2026-12-05">
+      <description>
+        <p>The package now includes THIRD-PARTY-NOTICES.md, and the license states the rights the LGPL gives for Qt and KDE Frameworks. The app itself is unchanged.</p>
+      </description>
+    </release>
     <release version="1.2.0" date="2026-12-05">
       <description>
         <p>Safer cleanup: main folders, keys, Git data, encrypted vaults, backups and files in use can no longer be removed, only what has been in the Trash for over 30 days is emptied by default, and every cleanup can be simulated first. New: junk files and leftovers of removed programs (moved to the Trash), a live process list, and duplicate search with a choice of which copy stays, checked byte by byte before removal.</p>
