@@ -17,6 +17,8 @@
 
 #include <algorithm>
 
+#include <unistd.h>
+
 namespace KTune
 {
 
@@ -55,7 +57,8 @@ QList<QPair<QString, qint64>> sampleProcRssSnapshot()
 {
     QList<QPair<QString, qint64>> list;
     const QDir proc(QStringLiteral("/proc"));
-    const long pageSz = 4096;
+    const long sysPage = ::sysconf(_SC_PAGESIZE);
+    const long pageSz = sysPage > 0 ? sysPage : 4096;
     for (const QString &pidStr : proc.entryList(QDir::Dirs | QDir::NoDotAndDotDot)) {
         bool okPid = false;
         const int pid = pidStr.toInt(&okPid);
@@ -385,6 +388,16 @@ QList<StartupItem> ServiceManager::listAll(const QList<BootBlameEntry> &blameLis
 
 bool ServiceManager::setAutostartEnabled(const QString &desktopFilePath, bool enabled, QString *errorOut)
 {
+    // Só mexe em entradas de autostart do próprio usuário (~/.config/autostart/*.desktop),
+    // nunca num caminho arbitrário que pudesse ser passado indevidamente.
+    const QString autoDir = QDir::cleanPath(QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) + QStringLiteral("/autostart"));
+    const QString cleanPath = QDir::cleanPath(desktopFilePath);
+    if (!cleanPath.endsWith(QStringLiteral(".desktop")) || !cleanPath.startsWith(autoDir + QLatin1Char('/'))) {
+        if (errorOut) {
+            *errorOut = i18nc("error", "Invalid startup file location: %1", desktopFilePath);
+        }
+        return false;
+    }
     QFile f(desktopFilePath);
     if (!f.open(QIODevice::ReadOnly | QIODevice::Text)) {
         if (errorOut) {

@@ -128,7 +128,8 @@ NetworkSnapshot NetProbe::collect()
         const QStringList p = line.split(QLatin1Char(':'));
         if (p.size() >= 4 && p.at(2) == QLatin1String("connected") && p.at(1) != QLatin1String("loopback")) {
             ns.activeIface = p.at(0);
-            activeConnName = p.at(3);
+            // CONNECTION é o último campo e pode conter ':': reúne o restante em vez de truncar
+            activeConnName = QStringList(p.mid(3)).join(QLatin1Char(':'));
             break;
         }
     }
