@@ -206,6 +206,21 @@ bool CleanEngine::isSafeCleanPath(const QString &path, const QString &homeDir)
         return false;
     }
 
+    // A validação acima é léxica. Um symlink num componente intermediário (ex.: ~/.cache sendo
+    // um link para fora do home) poderia escapar da allowlist. Resolvemos o diretório-pai real e
+    // exigimos que o alvo continue sob o home; o componente final não é resolvido (um link final
+    // é removido como link, não seguido).
+    {
+        const QFileInfo fi(clean);
+        const QString realParent = QFileInfo(fi.absolutePath()).canonicalFilePath();
+        if (!realParent.isEmpty()) {
+            const QString realClean = QDir::cleanPath(realParent + QLatin1Char('/') + fi.fileName());
+            if (realClean != home && !realClean.startsWith(home + QLatin1Char('/'))) {
+                return false;
+            }
+        }
+    }
+
     // Hard forbidden names & protected directories. Whole path segments are
     // compared, so ".git" is blocked but ".gitignore" or ".github" are not.
     for (const QString &seg : clean.split(QLatin1Char('/'), Qt::SkipEmptyParts)) {

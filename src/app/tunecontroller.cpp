@@ -1057,6 +1057,16 @@ bool TuneController::removeBrokenEntry(const QString &kind, const QString &path)
     }
     bool ok = false;
     if (kind == QLatin1String("symlink")) {
+        // Remoção permanente: só de um link simbólico de verdade e nunca de um caminho protegido.
+        // (Defesa caso este método seja acionado com um alvo inesperado.)
+        if (!QFileInfo(path).isSymLink()) {
+            showBanner(i18nc("integrity", "Not removed: %1 is not a broken link.", QFileInfo(path).fileName()), QStringLiteral("warning"));
+            return false;
+        }
+        if (PathGuard().classify(path).risk == PathRisk::Protected) {
+            showBanner(i18nc("integrity", "%1 was not removed because it is protected.", QFileInfo(path).fileName()), QStringLiteral("warning"));
+            return false;
+        }
         ok = QFile::remove(path);
     } else {
         QString out;
