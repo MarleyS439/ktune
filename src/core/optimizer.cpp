@@ -382,9 +382,21 @@ ActionOutcome Optimizer::configureBalooExclusions(bool enableExclusions)
 
 ActionOutcome Optimizer::createSafetySnapshot(const QString &description)
 {
-    QString safe = description;
-    safe.remove(QLatin1Char('"')).remove(QLatin1Char('`')).remove(QLatin1Char('$'));
-    return runRootScript(QStringLiteral("snapper -c root create --description \"%1\" --cleanup-algorithm number\n").arg(safe));
+    // A descrição vai como argumento (argv), não interpolada num script shell: dispensa saneamento
+    // e remove qualquer risco de quebra/injeção por caracteres especiais na descrição.
+    const PrivilegedResult pr = PrivilegeExec::runCommand(
+        QStringLiteral("snapper"),
+        {QStringLiteral("-c"), QStringLiteral("root"), QStringLiteral("create"),
+         QStringLiteral("--description"), description,
+         QStringLiteral("--cleanup-algorithm"), QStringLiteral("number")},
+        i18nc("sudo", "Create a system restore snapshot"), 120000);
+    ActionOutcome res;
+    res.ok = pr.ok;
+    res.cancelled = pr.cancelled;
+    res.message = pr.output.isEmpty()
+        ? (pr.ok ? i18nc("status", "Applied successfully.") : i18nc("status", "The command failed without saying why."))
+        : pr.output;
+    return res;
 }
 
 } // namespace KTune
